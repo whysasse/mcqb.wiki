@@ -1,4 +1,4 @@
-# Emotions, emotions
+Idéias brilhando e soando... 
 
 [16/Jul/15, 11:35:37 AM] Fabio Sasseron: 
 - dai eu pensei em fazer algo mais abstrato
