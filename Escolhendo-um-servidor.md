@@ -1,4 +1,4 @@
-# Escolhendo um servidor
+Temos algumas opções de servidor git. Aqui estão algumas características de cada um para decidirmos qual usar. 
 
 ## GitHub
 - os repositórios gratuitos são públicos (todos podem ver), mas podemos impedir modificação pra quem não for colaborador do repo. 
