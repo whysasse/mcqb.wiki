@@ -8,3 +8,6 @@
     - é difícil portar de um pra outro?
     - quais as vantagens do p5.js?
 - usar GitHub, Bitbucket ou Dreamhost?
+- que tem como digitar/rodar processing dentro do editor atom, que é integrado com git.
+    - instalação: https://atom.io/packages/processing
+    - language highlight: https://atom.io/packages/processing-language
