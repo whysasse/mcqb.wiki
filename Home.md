@@ -13,7 +13,7 @@ Queremos usar o livro [Nature of Code](http://natureofcode.com) como guia para c
     - qual a diferença na hora de escrever?
     - é difícil portar de um pra outro?
     - quais as vantagens do p5.js?
-- usar GitHub, Bitbucket ou Dreamhost?
+- usar GitHub, Bitbucket ou Dreamhost? Veja uma [[comparação|Escolhendo]]. 
 
 ## Lembretes
 - Fá está usando o Atom como editor de código não-procéssico. É feito pelo GitHub e integra bem com git, tipo marcando no código a linha que foi alterada. 
