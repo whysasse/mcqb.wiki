@@ -1,0 +1,3 @@
+Porque photobombing é muito semana passada...
+
+A gente carrega uma foto e em cima dela criam-se entidades que se movem de forma autônoma. cada uma tem um gosto, algumas preferem pixels claros, outras escuros, outras saturados, etc. as entidades vão naturalmente se agrupar mais em cima do grupo de pixels que elas gostam. alguns tipos específicos de entidades podem comer pixels e cagar pixels diferentes, tipo come um pixel verde e caga um amarelo. assim a imagem vai sendo deformada lentamente, organicamente, ficando lindamente (e literalmente) cagada. fiquei curioso pra ver o resultado.
