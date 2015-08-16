@@ -21,3 +21,7 @@
 ### [I.4 A Normal Distribution of Random Numbers](http://natureofcode.com/book/introduction/#i4-a-normal-distribution-of-random-numbers)
 
 [Example I.4: Gaussian distribution](http://natureofcode.com/book/introduction/#intro_example4)
+
+[Exercise I.4](http://natureofcode.com/book/introduction/#exercise-i4)
+
+[Exercise I.5](http://natureofcode.com/book/introduction/#exercise-i5)
