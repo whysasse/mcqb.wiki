@@ -15,3 +15,9 @@
 [Exercise I.2](http://natureofcode.com/book/introduction/#exercise-i2)
 
 [Example I.3: Walker that tends to move to the right](http://natureofcode.com/book/introduction/#intro_example3)
+
+[Exercise I.3](http://natureofcode.com/book/introduction/#exercise-i3)
+
+### [I.4 A Normal Distribution of Random Numbers](http://natureofcode.com/book/introduction/#i4-a-normal-distribution-of-random-numbers)
+
+[Example I.4: Gaussian distribution](http://natureofcode.com/book/introduction/#intro_example4)
