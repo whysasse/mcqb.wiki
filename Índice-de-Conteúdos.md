@@ -141,26 +141,64 @@ Este arquivo não está completo. Eu gostaria de ter um lugar com links para tod
 ### 2.3 Force Accumulation
 [Book](http://natureofcode.com/book/chapter-2-forces/#23-force-accumulation)
 
+[Exercise 2.1](http://natureofcode.com/book/chapter-2-forces/#exercise-21)
+
 ### 2.4 Dealing with Mass
 [Book](http://natureofcode.com/book/chapter-2-forces/#24-dealing-with-mass)
+
+[Exercise 2.2](http://natureofcode.com/book/chapter-2-forces/#exercise-22)
 
 ### 2.5 Creating Forces
 [Book](http://natureofcode.com/book/chapter-2-forces/#25-creating-forces)
 
+[Example 2.1: Forces](http://natureofcode.com/book/chapter-2-forces/#chapter02_example1)
+
+[Example 2.2: Forces acting on many objects](http://natureofcode.com/book/chapter-2-forces/#chapter02_example2)
+
+[Exercise 2.3](http://natureofcode.com/book/chapter-2-forces/#exercise-23)
+
 ### 2.6 Gravity on Earth and Modeling a Force
 [Book](http://natureofcode.com/book/chapter-2-forces/#26-gravity-on-earth-and-modeling-a-force)
+
+[Example 2.3: Gravity scaled by mass](http://natureofcode.com/book/chapter-2-forces/#chapter02_example3)
 
 ### 2.7 Friction
 [Book](http://natureofcode.com/book/chapter-2-forces/#27-friction)
 
+[Example 2.4: Including friction](http://natureofcode.com/book/chapter-2-forces/#chapter02_example4)
+
+[Exercise 2.4](http://natureofcode.com/book/chapter-2-forces/#exercise-24)
+
 ### 2.8 Air and Fluid Resistance
 [Book](http://natureofcode.com/book/chapter-2-forces/#28-air-and-fluid-resistance)
+
+[Example 2.5: Fluid Resistance](http://natureofcode.com/book/chapter-2-forces/#chapter02_example5)
+
+[Exercise 2.5](http://natureofcode.com/book/chapter-2-forces/#exercise-25)
+
+[Exercise 2.6](http://natureofcode.com/book/chapter-2-forces/#exercise-26)
+
+[Exercise 2.7](http://natureofcode.com/book/chapter-2-forces/#exercise-27)
 
 ### 2.9 Gravitational Attraction
 [Book](http://natureofcode.com/book/chapter-2-forces/#29-gravitational-attraction)
 
+[Example 2.6: Attraction](http://natureofcode.com/book/chapter-2-forces/#chapter02_example6)
+
+[Example 2.7: Attraction with many Movers](http://natureofcode.com/book/chapter-2-forces/#chapter02_example7)
+
+[Exercise 2.8](http://natureofcode.com/book/chapter-2-forces/#exercise-28)
+
+[Exercise 2.9](http://natureofcode.com/book/chapter-2-forces/#exercise-29)
+
 ### 2.10 Everything Attracts (or Repels) Everything
 [Book](http://natureofcode.com/book/chapter-2-forces/#210-everything-attracts-or-repels-everything)
+
+[Example 2.8: Mutual attraction](http://natureofcode.com/book/chapter-2-forces/#chapter02_example8)
+
+[Exercise 2.10](http://natureofcode.com/book/chapter-2-forces/#exercise-210)
+
+[The Ecosystem Project - Step 2 Exercise](http://natureofcode.com/book/chapter-2-forces/#the-ecosystem-project)
 
 ## Chapter 3.  Oscillation
 [Book](http://natureofcode.com/book/chapter-3-oscillation)
