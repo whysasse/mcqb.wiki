@@ -1,8 +1,11 @@
-## [INTRODUCTION](http://natureofcode.com/book/introduction/)
+## INTRODUCTION
+[Book](http://natureofcode.com/book/introduction/) | [Video](https://vimeo.com/58388167)
 
-### [I.1 Random Walks](http://natureofcode.com/book/introduction/#i1-random-walks)
+### I.1 Random Walks
+[Book](http://natureofcode.com/book/introduction/#i1-random-walks) | [Video](https://vimeo.com/58391447)
 
-### [I.2 The Random Walker Class](http://natureofcode.com/book/introduction/#i2-the-random-walker-class)
+### I.2 The Random Walker Class
+[Book](http://natureofcode.com/book/introduction/#i2-the-random-walker-class)
 
 [Example I.1: Traditional random walk](http://natureofcode.com/book/introduction/#intro_example1)
 
@@ -10,7 +13,8 @@
 
 [Exercise I.1](http://natureofcode.com/book/introduction/#exercise-i1)
 
-### [I.3 Probability and Non-Uniform Distributions](http://natureofcode.com/book/introduction/#i3-probability-and-non-uniform-distributions)
+### I.3 Probability and Non-Uniform Distributions
+[Book](http://natureofcode.com/book/introduction/#i3-probability-and-non-uniform-distributions) | [Video](https://vimeo.com/58400734)
 
 [Exercise I.2](http://natureofcode.com/book/introduction/#exercise-i2)
 
@@ -18,7 +22,8 @@
 
 [Exercise I.3](http://natureofcode.com/book/introduction/#exercise-i3)
 
-### [I.4 A Normal Distribution of Random Numbers](http://natureofcode.com/book/introduction/#i4-a-normal-distribution-of-random-numbers)
+### I.4 A Normal Distribution of Random Numbers
+[Book](http://natureofcode.com/book/introduction/#i4-a-normal-distribution-of-random-numbers) | [Video](https://vimeo.com/58489018)
 
 [Example I.4: Gaussian distribution](http://natureofcode.com/book/introduction/#intro_example4)
 
