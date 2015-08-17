@@ -197,3 +197,24 @@ Este arquivo não está completo. Eu gostaria de ter um lugar com links para tod
 
 ## Chapter 4.  Particle Systems
 [Book](http://natureofcode.com/book/chapter-4-particle-systems)
+
+### 4.1 Why We Need Particle Systems
+[Book](http://natureofcode.com/book/chapter-4-particle-systems/#41-why-we-need-particle-systems)
+
+### 4.2 A Single Particle
+[Book](http://natureofcode.com/book/chapter-4-particle-systems/#42-a-single-particle)
+
+### 4.3 The ArrayList
+[Book](http://natureofcode.com/book/chapter-4-particle-systems/#43-the-arraylist)
+
+### 4.4 The Particle System Class
+[Book](http://natureofcode.com/book/chapter-4-particle-systems/#44-the-particle-system-class)
+
+### 4.5 A System of Systems
+[Book](http://natureofcode.com/book/chapter-4-particle-systems/#45-a-system-of-systems)
+
+### 4.6 Inheritance and Polymorphism: An Introduction
+[Book](http://natureofcode.com/book/chapter-4-particle-systems/#46-inheritance-and-polymorphism-an-introduction)
+
+### 4.7 Inheritance Basics
+[Book](http://natureofcode.com/book/chapter-4-particle-systems/#47-inheritance-basics)
