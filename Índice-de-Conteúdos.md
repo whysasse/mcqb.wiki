@@ -53,3 +53,9 @@
 
 ### I.7 Onward
 [Book](http://natureofcode.com/book/introduction/#i7-onward)
+
+## Chapter 1. Vectors
+[Book](http://natureofcode.com/book/chapter-1-vectors) | [Video](https://vimeo.com/58734251)
+
+### 1.1 Vectors, You Complete Me
+[Book](http://natureofcode.com/book/introduction/#11-vectors-you-complete-me)
