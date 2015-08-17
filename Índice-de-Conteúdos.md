@@ -1,4 +1,4 @@
-(Este arquivo não está completo. Eu gostaria de ter um lugar com links para todo o conteúdo incluindo exemplos e exercícios. Vou fazer capítulos conforme nós evoluirmos no processo)
+Este arquivo não está completo. Eu gostaria de ter um lugar com links para todo o conteúdo – incluindo exemplos e exercícios. Vou incluir capítulos conforme nós evoluirmos no processo.
 
 ## Introduction
 [Book](http://natureofcode.com/book/introduction/) | [Video](https://vimeo.com/58388167)
