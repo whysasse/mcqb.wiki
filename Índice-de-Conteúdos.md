@@ -218,3 +218,86 @@ Este arquivo não está completo. Eu gostaria de ter um lugar com links para tod
 
 ### 4.7 Inheritance Basics
 [Book](http://natureofcode.com/book/chapter-4-particle-systems/#47-inheritance-basics)
+
+### 4.8 Particles with Inheritance
+[Book](http://natureofcode.com/book/chapter-4-particle-systems/#48-particles-with-inheritance)
+
+### 4.9 Polymorphism Basics
+[Book](http://natureofcode.com/book/chapter-4-particle-systems/#49-polymorphism-basics)
+
+### 4.10 Particle Systems with Polymorphism
+[Book](http://natureofcode.com/book/chapter-4-particle-systems/#410-particle-systems-with-polymorphism)
+
+### 4.11 Particle Systems with Forces
+[Book](http://natureofcode.com/book/chapter-4-particle-systems/#411-particle-systems-with-forces)
+
+### 4.12 Particle Systems with Repellers
+[Book](http://natureofcode.com/book/chapter-4-particle-systems/#412-particle-systems-with-repellers)
+
+### 4.13 Image Textures and Additive Blending
+[Book](http://natureofcode.com/book/chapter-4-particle-systems/#413-image-textures-and-additive-blending)
+
+## Chapter 5.  Physics Libraries
+[Book](http://natureofcode.com/book/chapter-5-physics-libraries/)
+
+### 5.1 What Is Box2D and When Is It Useful?
+[Book](http://natureofcode.com/book/chapter-5-physics-libraries/#51-what-is-box2d-and-when-is-it-useful)
+
+### 5.2 Getting Box2D in Processing
+[Book](http://natureofcode.com/book/chapter-5-physics-libraries/#52-getting-box2d-in-processing)
+
+### 5.3 Box2D Basics
+[Book](http://natureofcode.com/book/chapter-5-physics-libraries/#53-box2d-basics)
+
+### 5.4 Living in a Box2D World
+[Book](http://natureofcode.com/book/chapter-5-physics-libraries/#54-living-in-a-box2d-world)
+
+### 5.5 Building a Box2D Body
+[Book](http://natureofcode.com/book/chapter-5-physics-libraries/#55-building-a-box2d-body)
+
+### 5.6 Three’s Company: Bodies and Shapes and Fixtures
+[Book](http://natureofcode.com/book/chapter-5-physics-libraries/#56-threes-company-bodies-and-shapes-and-fixtures)
+
+### 5.7  Box2D and Processing: Reunited and It Feels So Good
+[Book](http://natureofcode.com/book/chapter-5-physics-libraries/#57-box2d-and-processing-reunited-and-it-feels-so-good)
+
+### 5.8  Fixed Box2D Objects
+[Book](http://natureofcode.com/book/chapter-5-physics-libraries/#58-fixed-box2d-objects)
+
+### 5.9  A Curvy Boundary
+[Book](http://natureofcode.com/book/chapter-5-physics-libraries/#59-a-curvy-boundary)
+
+### 5.10  Complex Forms
+[Book](http://natureofcode.com/book/chapter-5-physics-libraries/#510-complex-forms)
+
+### 5.11 Feeling Attached—Box2D Joints
+[Book](http://natureofcode.com/book/chapter-5-physics-libraries/#511-feeling-attachedbox2d-joints)
+
+### 5.12 Bringing It All Back Home to Forces
+[Book](http://natureofcode.com/book/chapter-5-physics-libraries/#512-bringing-it-all-back-home-to-forces)
+
+### 5.13 Collision Events
+[Book](http://natureofcode.com/book/chapter-5-physics-libraries/#513-collision-events)
+
+### 5.14 A Brief Interlude—Integration Methods
+[Book](http://natureofcode.com/book/chapter-5-physics-libraries/#514-a-brief-interludeintegration-methods)
+
+### 5.15 Verlet Physics with toxiclibs
+[Book](http://natureofcode.com/book/chapter-5-physics-libraries/#515-verlet-physics-with-toxiclibs)
+
+### 5.16 Particles and Springs in toxiclibs
+[Book](http://natureofcode.com/book/chapter-5-physics-libraries/#516-particles-and-springs-in-toxiclibs)
+
+### 5.17 Putting It All Together: A Simple Interactive Spring
+[Book](http://natureofcode.com/book/chapter-5-physics-libraries/#517-putting-it-all-together-a-simple-interactive-spring)
+
+### 5.18 Connected Systems, Part I: String
+[Book](http://natureofcode.com/book/chapter-5-physics-libraries/#518-connected-systems-part-i-string)
+
+### 5.19 Connected Systems, Part II: Force-Directed Graph
+[Book](http://natureofcode.com/book/chapter-5-physics-libraries/#519-connected-systems-part-ii-force-directed-graph)
+
+### 5.20 Attraction and Repulsion Behaviors
+[Book](http://natureofcode.com/book/chapter-5-physics-libraries/#520-attraction-and-repulsion-behaviors)
+
+## Chapter 6.  Autonomous Agents
