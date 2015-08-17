@@ -1,4 +1,4 @@
-## INTRODUCTION
+## Introduction
 [Book](http://natureofcode.com/book/introduction/) | [Video](https://vimeo.com/58388167)
 
 ### I.1 Random Walks
@@ -58,4 +58,4 @@
 [Book](http://natureofcode.com/book/chapter-1-vectors) | [Video](https://vimeo.com/58734251)
 
 ### 1.1 Vectors, You Complete Me
-[Book](http://natureofcode.com/book/introduction/#11-vectors-you-complete-me)
+[Book](http://natureofcode.com/book/chapter-1-vectors/#11-vectors-you-complete-me)
