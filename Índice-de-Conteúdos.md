@@ -340,4 +340,3 @@ Este arquivo não está completo. Eu gostaria de ter um lugar com links para tod
 [Book](http://natureofcode.com/book/chapter-6-autonomous-agents/#612-combinations)
 
 ### 6.13  Flocking
-[Book](http://natureofcode.com/book/chapter-6-autonomous-agents/#612-combinations)
