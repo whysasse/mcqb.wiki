@@ -301,3 +301,43 @@ Este arquivo não está completo. Eu gostaria de ter um lugar com links para tod
 [Book](http://natureofcode.com/book/chapter-5-physics-libraries/#520-attraction-and-repulsion-behaviors)
 
 ## Chapter 6.  Autonomous Agents
+[Book](http://natureofcode.com/book/chapter-6-autonomous-agents/)
+
+### 6.1  Forces from Within
+[Book](http://natureofcode.com/book/chapter-6-autonomous-agents/#61-forces-from-within)
+
+### 6.2  Vehicles and Steering
+[Book](http://natureofcode.com/book/chapter-6-autonomous-agents/#62-vehicles-and-steering)
+
+### 6.3  The Steering Force
+[Book](http://natureofcode.com/book/chapter-6-autonomous-agents/#63-the-steering-force)
+
+### 6.4  Arriving Behavior
+[Book](http://natureofcode.com/book/chapter-6-autonomous-agents/#64-arriving-behavior)
+
+### 6.5 Your Own Desires: Desired Velocity
+[Book](http://natureofcode.com/book/chapter-6-autonomous-agents/#65-your-own-desires-desired-velocity)
+
+### 6.6  Flow Fields
+[Book](http://natureofcode.com/book/chapter-6-autonomous-agents/#66-flow-fields)
+
+### 6.7  The Dot Product
+[Book](http://natureofcode.com/book/chapter-6-autonomous-agents/#67-the-dot-product)
+
+### 6.8  Path Following
+[Book](http://natureofcode.com/book/chapter-6-autonomous-agents/#68-path-following)
+
+### 6.9 Path Following with Multiple Segments
+[Book](http://natureofcode.com/book/chapter-6-autonomous-agents/#69-path-following-with-multiple-segments)
+
+### 6.10  Complex Systems
+[Book](http://natureofcode.com/book/chapter-6-autonomous-agents/#610-complex-systems)
+
+### 6.11  Group Behaviors (or: Let’s not run into each other)
+[Book](http://natureofcode.com/book/chapter-6-autonomous-agents/#611-group-behaviors-or-lets-not-run-into-each-other)
+
+### 6.12  Combinations
+[Book](http://natureofcode.com/book/chapter-6-autonomous-agents/#612-combinations)
+
+### 6.13  Flocking
+[Book](http://natureofcode.com/book/chapter-6-autonomous-agents/#612-combinations)
