@@ -31,11 +31,13 @@
 
 [Exercise I.5](http://natureofcode.com/book/introduction/#exercise-i5)
 
-### [I.5 A Custom Distribution of Random Numbers](http://natureofcode.com/book/introduction/#i5-a-custom-distribution-of-random-numbers)
+### I.5 A Custom Distribution of Random Numbers
+[Book](http://natureofcode.com/book/introduction/#i5-a-custom-distribution-of-random-numbers) | [Video](https://vimeo.com/58490313)
 
 [Exercise I.6](http://natureofcode.com/book/introduction/#exercise-i6)
 
-### [I.6 Perlin Noise (A Smoother Approach)](http://natureofcode.com/book/introduction/#i6-perlin-noise-a-smoother-approach)
+### I.6 Perlin Noise (A Smoother Approach)
+[Book](http://natureofcode.com/book/introduction/#i6-perlin-noise-a-smoother-approach) | [Video](https://vimeo.com/58492076)
 
 [Example I.5: Perlin noise walker](http://natureofcode.com/book/introduction/#intro_example5)
 
