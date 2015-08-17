@@ -59,3 +59,29 @@
 
 ### 1.1 Vectors, You Complete Me
 [Book](http://natureofcode.com/book/chapter-1-vectors/#11-vectors-you-complete-me)
+
+[Example 1.1: Bouncing ball with no vectors](http://natureofcode.com/book/chapter-1-vectors/#chapter01_example1)
+
+### 1.2 Vectors for Processing Programmers
+[Book](http://natureofcode.com/book/chapter-1-vectors/#12-vectors-for-processing-programmers)
+
+### 1.3 Vector Addition
+[Book](http://natureofcode.com/book/chapter-1-vectors/#13-vector-addition)
+
+[Example 1.2: Bouncing ball with PVectors!](http://natureofcode.com/book/chapter-1-vectors/#chapter01_example2)
+
+[Exercise 1.1](http://natureofcode.com/book/chapter-1-vectors/#exercise-11)
+
+[Exercise 1.2](http://natureofcode.com/book/chapter-1-vectors/#exercise-12)
+
+[Exercise 1.3](http://natureofcode.com/book/chapter-1-vectors/#exercise-13)
+
+### 1.4 More Vector Math
+[Book](http://natureofcode.com/book/chapter-1-vectors/#14-more-vector-math)
+
+[Example 1.3: Vector subtraction](http://natureofcode.com/book/chapter-1-vectors/#chapter01_example3)
+
+[Example 1.4: Multiplying a vector](http://natureofcode.com/book/chapter-1-vectors/#chapter01_example4)
+
+### 1.5 Vector Magnitude
+[Book](http://natureofcode.com/book/chapter-1-vectors/#15-vector-magnitude)
