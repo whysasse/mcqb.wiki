@@ -340,3 +340,131 @@ Este arquivo não está completo. Eu gostaria de ter um lugar com links para tod
 [Book](http://natureofcode.com/book/chapter-6-autonomous-agents/#612-combinations)
 
 ### 6.13  Flocking
+[Book](http://natureofcode.com/book/chapter-6-autonomous-agents/#613-flocking)
+      
+### 6.14  Algorithmic Efficiency (or: Why does my $@(*%! run so slowly?)
+[Book](http://natureofcode.com/book/chapter-6-autonomous-agents/#614-algorithmic-efficiency-or-why-does-my-run-so-slowly)
+
+### 6.15  A Few Last Notes: Optimization Tricks
+[Book](http://natureofcode.com/book/chapter-6-autonomous-agents/#615-a-few-last-notes-optimization-tricks)
+
+## Chapter 7.  Cellular Automata
+[Book](http://natureofcode.com/book/chapter-7-cellular-automata/)
+
+### 7.1 What Is a Cellular Automaton?
+[Book](http://natureofcode.com/book/chapter-7-cellular-automata/#71-what-is-a-cellular-automaton)
+
+### 7.2  Elementary Cellular Automata
+[Book](http://natureofcode.com/book/chapter-7-cellular-automata/#72-elementary-cellular-automata)
+
+### 7.3 How to Program an Elementary CA
+[Book](http://natureofcode.com/book/chapter-7-cellular-automata/#73-how-to-program-an-elementary-ca)
+
+### 7.4 Drawing an Elementary CA
+[Book](http://natureofcode.com/book/chapter-7-cellular-automata/#74-drawing-an-elementary-ca)
+
+### 7.5 Wolfram Classification
+[Book](http://natureofcode.com/book/chapter-7-cellular-automata/#75-wolfram-classification)
+
+### 7.6 The Game of Life
+[Book](http://natureofcode.com/book/chapter-7-cellular-automata/#76-the-game-of-life)
+
+### 7.7  Programming the Game of Life
+[Book](http://natureofcode.com/book/chapter-7-cellular-automata/#77-programming-the-game-of-life)
+
+### 7.8 Object-Oriented Cells
+[Book](http://natureofcode.com/book/chapter-7-cellular-automata/#78-object-oriented-cells)
+
+### 7.9 Variations of Traditional CA
+[Book](http://natureofcode.com/book/chapter-7-cellular-automata/#79-variations-of-traditional-ca)
+
+## Chapter 8.  Fractals
+[Book](http://natureofcode.com/book/chapter-8-fractals/)
+
+### 8.1  What Is a Fractal?
+[Book](http://natureofcode.com/book/chapter-8-fractals/#81-what-is-a-fractal)
+
+### 8.2 Recursion
+[Book](http://natureofcode.com/book/chapter-8-fractals/#82-recursion)
+
+### 8.3  The Cantor Set with a Recursive Function
+[Book](http://natureofcode.com/book/chapter-8-fractals/#83-the-cantor-set-with-a-recursive-function)
+
+### 8.4  The Koch Curve and the ArrayList Technique
+[Book](http://natureofcode.com/book/chapter-8-fractals/#84-the-koch-curve-and-the-arraylist-technique)
+
+### 8.5  Trees
+[Book](http://natureofcode.com/book/chapter-8-fractals/#85-trees)
+
+### 8.6  L-systems
+[Book](http://natureofcode.com/book/chapter-8-fractals/#86-l-systems)
+
+## Chapter 9.  The Evolution of Code
+[Book](http://natureofcode.com/book/chapter-9-the-evolution-of-code/)
+
+### 9.1  Genetic Algorithms: Inspired by Actual Events
+[Book](http://natureofcode.com/book/chapter-9-the-evolution-of-code/#91-genetic-algorithms-inspired-by-actual-events)
+
+### 9.2 Why Use Genetic Algorithms?
+[Book](http://natureofcode.com/book/chapter-9-the-evolution-of-code/#92-why-use-genetic-algorithms)
+
+### 9.3  Darwinian Natural Selection
+[Book](http://natureofcode.com/book/chapter-9-the-evolution-of-code/#93-darwinian-natural-selection)
+
+### 9.4 The Genetic Algorithm, Part I: Creating a Population
+[Book](http://natureofcode.com/book/chapter-9-the-evolution-of-code/#94-the-genetic-algorithm-part-i-creating-a-population)
+
+### 9.5 The Genetic Algorithm, Part II: Selection
+[Book](http://natureofcode.com/book/chapter-9-the-evolution-of-code/#95-the-genetic-algorithm-part-ii-selection)
+
+### 9.6 The Genetic Algorithm, Part III: Reproduction
+[Book](http://natureofcode.com/book/chapter-9-the-evolution-of-code/#96-the-genetic-algorithm-part-iii-reproduction)
+
+### 9.7  Code for Creating the Population
+[Book](http://natureofcode.com/book/chapter-9-the-evolution-of-code/#97-code-for-creating-the-population)
+
+### 9.8  Genetic Algorithms: Putting It All Together
+[Book](http://natureofcode.com/book/chapter-9-the-evolution-of-code/#98-genetic-algorithms-putting-it-all-together)
+
+### 9.9  Genetic Algorithms: Make Them Your Own
+[Book](http://natureofcode.com/book/chapter-9-the-evolution-of-code/#99-genetic-algorithms-make-them-your-own)
+
+### 9.10  Evolving Forces: Smart Rockets
+[Book](http://natureofcode.com/book/chapter-9-the-evolution-of-code/#910-evolving-forces-smart-rockets)
+
+### 9.11 Smart Rockets: Putting It All Together
+[Book](http://natureofcode.com/book/chapter-9-the-evolution-of-code/#911-smart-rockets-putting-it-all-together)
+
+### 9.12 Interactive Selection
+[Book](http://natureofcode.com/book/chapter-9-the-evolution-of-code/#912-interactive-selection)
+
+### 9.13  Ecosystem Simulation
+[Book](http://natureofcode.com/book/chapter-9-the-evolution-of-code/#913-ecosystem-simulation)
+
+## Chapter 10.  Neural Networks
+[Book](http://natureofcode.com/book/chapter-10-neural-networks/)
+
+### 10.1 Artificial Neural Networks: Introduction and Application
+[Book](http://natureofcode.com/book/chapter-10-neural-networks/#101-artificial-neural-networks-introduction-and-application)
+
+### 10.2  The Perceptron
+[Book](http://natureofcode.com/book/chapter-10-neural-networks/#102-the-perceptron)
+
+### 10.3  Simple Pattern Recognition Using a Perceptron
+[Book](http://natureofcode.com/book/chapter-10-neural-networks/#103-simple-pattern-recognition-using-a-perceptron)
+
+### 10.4  Coding the Perceptron
+[Book](http://natureofcode.com/book/chapter-10-neural-networks/#104-coding-the-perceptron)
+
+### 10.5  A Steering Perceptron
+[Book](http://natureofcode.com/book/chapter-10-neural-networks/#105-a-steering-perceptron)
+
+### 10.6  It’s a “Network,” Remember?
+[Book](http://natureofcode.com/book/chapter-10-neural-networks/#106-its-a-network-remember)
+
+### 10.7  Neural Network Diagrams
+[Book](http://natureofcode.com/book/chapter-10-neural-networks/#107-neural-network-diagrams)
+
+### 10.8  Animating Feed Forward
+[Book](http://natureofcode.com/book/chapter-10-neural-networks/#108-animating-feed-forward)
+
