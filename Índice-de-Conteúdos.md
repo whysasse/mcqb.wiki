@@ -468,3 +468,5 @@ Este arquivo não está completo. Eu gostaria de ter um lugar com links para tod
 ### 10.8  Animating Feed Forward
 [Book](http://natureofcode.com/book/chapter-10-neural-networks/#108-animating-feed-forward)
 
+## Further Reading
+[Book](http://natureofcode.com/book/further-reading)
