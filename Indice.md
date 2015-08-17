@@ -25,3 +25,23 @@
 [Exercise I.4](http://natureofcode.com/book/introduction/#exercise-i4)
 
 [Exercise I.5](http://natureofcode.com/book/introduction/#exercise-i5)
+
+### [I.5 A Custom Distribution of Random Numbers](http://natureofcode.com/book/introduction/#i5-a-custom-distribution-of-random-numbers)
+
+[Exercise I.6](http://natureofcode.com/book/introduction/#exercise-i6)
+
+### [I.6 Perlin Noise (A Smoother Approach)](http://natureofcode.com/book/introduction/#i6-perlin-noise-a-smoother-approach)
+
+[Example I.5: Perlin noise walker](http://natureofcode.com/book/introduction/#intro_example5)
+
+[Exercise I.7](http://natureofcode.com/book/introduction/#exercise-i7)
+
+[Example I.6: 2D Perlin noise](http://natureofcode.com/book/introduction/#intro_example6)
+
+[Exercise I.8](http://natureofcode.com/book/introduction/#exercise-i8)
+
+[Exercise I.9](http://natureofcode.com/book/introduction/#exercise-i9)
+
+[Exercise I.10](http://natureofcode.com/book/introduction/#exercise-i10)
+
+### [I.7 Onward](http://natureofcode.com/book/introduction/#i7-onward)
