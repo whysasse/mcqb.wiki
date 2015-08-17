@@ -206,8 +206,16 @@ Este arquivo não está completo. Eu gostaria de ter um lugar com links para tod
 ### 3.1  Angles
 [Book](http://natureofcode.com/book/chapter-3-oscillation/#31-angles)
 
+[Exercise 3.1](http://natureofcode.com/book/chapter-3-oscillation/#exercise-31)
+
 ### 3.2 Angular Motion
 [Book](http://natureofcode.com/book/chapter-3-oscillation/#32-angular-motion)
+
+[Example 3.1: Angular motion using rotate()](http://natureofcode.com/book/chapter-3-oscillation/#chapter03_example1)
+
+[Example 3.2: Forces with (arbitrary) angular motion](http://natureofcode.com/book/chapter-3-oscillation/#chapter03_example2)
+
+[Exercise 3.2](http://natureofcode.com/book/chapter-3-oscillation/#exercise-32)
 
 ### 3.3 Trigonometry
 [Book](http://natureofcode.com/book/chapter-3-oscillation/#33-trigonometry)
@@ -215,23 +223,71 @@ Este arquivo não está completo. Eu gostaria de ter um lugar com links para tod
 ### 3.4 Pointing in the Direction of Movement
 [Book](http://natureofcode.com/book/chapter-3-oscillation/#34-pointing-in-the-direction-of-movement)
 
+[Example 3.3: Pointing in the direction of motion](http://natureofcode.com/book/chapter-3-oscillation/#chapter03_example3)
+
+[Exercise 3.3](http://natureofcode.com/book/chapter-3-oscillation/#exercise-33)
+
 ### 3.5 Polar vs. Cartesian Coordinates
 [Book](http://natureofcode.com/book/chapter-3-oscillation/#35-polar-vs-cartesian-coordinates)
+
+[Example 3.4: Polar to Cartesian](http://natureofcode.com/book/chapter-3-oscillation/#chapter03_example4)
+
+[Exercise 3.4](http://natureofcode.com/book/chapter-3-oscillation/#exercise-34)
+
+[Exercise 3.5](http://natureofcode.com/book/chapter-3-oscillation/#exercise-35)
 
 ### 3.6 Oscillation Amplitude and Period
 [Book](http://natureofcode.com/book/chapter-3-oscillation/#36-oscillation-amplitude-and-period)
 
+[Example 3.5: Simple Harmonic Motion](http://natureofcode.com/book/chapter-3-oscillation/#chapter03_example5)
+
+[Exercise 3.6](http://natureofcode.com/book/chapter-3-oscillation/#exercise-36)
+
 ### 3.7 Oscillation with Angular Velocity
 [Book](http://natureofcode.com/book/chapter-3-oscillation/#37-oscillation-with-angular-velocity)
+
+[Example 3.6: Simple Harmonic Motion II](http://natureofcode.com/book/chapter-3-oscillation/#chapter03_example6)
+
+[Example 3.7: Oscillator objects](http://natureofcode.com/book/chapter-3-oscillation/#chapter03_example7)
+
+[Exercise 3.7](http://natureofcode.com/book/chapter-3-oscillation/#exercise-37)
+
+[Exercise 3.8](http://natureofcode.com/book/chapter-3-oscillation/#exercise-38)
 
 ### 3.8 Waves
 [Book](http://natureofcode.com/book/chapter-3-oscillation/#38-waves)
 
+[Example 3.8: Static wave drawn as a continuous line](http://natureofcode.com/book/chapter-3-oscillation/#chapter03_example8)
+
+[Example 3.9: The Wave](http://natureofcode.com/book/chapter-3-oscillation/#chapter03_example9)
+
+[Exercise 3.9](http://natureofcode.com/book/chapter-3-oscillation/#exercise-39)
+
+[Exercise 3.10](http://natureofcode.com/book/chapter-3-oscillation/#exercise-310)
+
+[Exercise 3.11](http://natureofcode.com/book/chapter-3-oscillation/#exercise-311)
+
 ### 3.9 Trigonometry and Forces: The Pendulum
 [Book](http://natureofcode.com/book/chapter-3-oscillation/#39-trigonometry-and-forces-the-pendulum)
 
+[Example 3.10: Swinging pendulum](http://natureofcode.com/book/#chapter-3-oscillation/chapter03_example10)
+
+[Exercise 3.12](http://natureofcode.com/book/chapter-3-oscillation/#exercise-312)
+
+[Exercise 3.13](http://natureofcode.com/book/chapter-3-oscillation/#exercise-313)
+
+[Exercise 3.14](http://natureofcode.com/book/chapter-3-oscillation/#exercise-314)
+
 ### 3.10 Spring Forces
 [Book](http://natureofcode.com/book/chapter-3-oscillation/#310-spring-forces)
+
+[Example 3.11: A Spring connection](http://natureofcode.com/book/chapter-3-oscillation/#chapter03_example11)
+
+[Exercise 3.15](http://natureofcode.com/book/chapter-3-oscillation/#exercise-315)
+
+[Exercise 3.16](http://natureofcode.com/book/chapter-3-oscillation/#exercise-316)
+
+[The Ecosystem Project - Step 3 Exercise](http://natureofcode.com/book/chapter-3-oscillation/#the-ecosystem-project)
 
 ## Chapter 4.  Particle Systems
 [Book](http://natureofcode.com/book/chapter-4-particle-systems)
@@ -242,11 +298,25 @@ Este arquivo não está completo. Eu gostaria de ter um lugar com links para tod
 ### 4.2 A Single Particle
 [Book](http://natureofcode.com/book/chapter-4-particle-systems/#42-a-single-particle)
 
+[Example 4.1: A single particle](http://natureofcode.com/book/chapter-4-particle-systems/#chapter04_example1)
+
+[Exercise 4.1](http://natureofcode.com/book/chapter-4-particle-systems/#exercise-41)
+
+[Exercise 4.2](http://natureofcode.com/book/chapter-4-particle-systems/#exercise-42)
+
 ### 4.3 The ArrayList
 [Book](http://natureofcode.com/book/chapter-4-particle-systems/#43-the-arraylist)
 
+[Example 4.2: ArrayList of particles with Iterator](http://natureofcode.com/book/chapter-4-particle-systems/#chapter04_example2)
+
 ### 4.4 The Particle System Class
 [Book](http://natureofcode.com/book/chapter-4-particle-systems/#44-the-particle-system-class)
+
+[Example 4.3: Simple Single Particle System](http://natureofcode.com/book/chapter-4-particle-systems/#chapter04_example3)
+
+[Exercise 4.3](http://natureofcode.com/book/chapter-4-particle-systems/#exercise-43)
+
+[Exercise 4.4](http://natureofcode.com/book/chapter-4-particle-systems/#exercise-44)
 
 ### 4.5 A System of Systems
 [Book](http://natureofcode.com/book/chapter-4-particle-systems/#45-a-system-of-systems)
