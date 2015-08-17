@@ -51,4 +51,5 @@
 
 [Exercise I.10](http://natureofcode.com/book/introduction/#exercise-i10)
 
-### [I.7 Onward](http://natureofcode.com/book/introduction/#i7-onward)
+### I.7 Onward
+[Book](http://natureofcode.com/book/introduction/#i7-onward)
