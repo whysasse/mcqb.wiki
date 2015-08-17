@@ -85,3 +85,44 @@
 
 ### 1.5 Vector Magnitude
 [Book](http://natureofcode.com/book/chapter-1-vectors/#15-vector-magnitude)
+
+[Example 1.5: Vector magnitude](http://natureofcode.com/book/chapter-1-vectors/#chapter01_example5)
+
+### 1.6 Normalizing Vectors
+[Book](http://natureofcode.com/book/chapter-1-vectors/#16-normalizing-vectors)
+
+[Example 1.6: Normalizing a vector](http://natureofcode.com/book/chapter-1-vectors/#chapter01_example6)
+
+### 1.7 Vector Motion: Velocity
+[Book](http://natureofcode.com/book/chapter-1-vectors/#17-vector-motion-velocity)
+
+[Example 1.7: Motion 101 (velocity)](http://natureofcode.com/book/chapter-1-vectors/#chapter01_example7)
+
+### 1.8 Vector Motion: Acceleration
+[Book](http://natureofcode.com/book/chapter-1-vectors/#18-vector-motion-acceleration)
+
+[Exercise 1.4](http://natureofcode.com/book/chapter-1-vectors/#exercise-14)
+
+[Example 1.8: Motion 101 (velocity and constant acceleration)](http://natureofcode.com/book/chapter-1-vectors/#chapter01_example8)
+
+[Exercise 1.5](http://natureofcode.com/book/chapter-1-vectors/#exercise-15)
+
+[Example 1.9: Motion 101 (velocity and random acceleration)](http://natureofcode.com/book/chapter-1-vectors/#chapter01_example9)
+
+[Exercise 1.6](http://natureofcode.com/book/chapter-1-vectors/#exercise-16)
+
+### 1.9 Static vs. Non-Static Functions
+[Book](http://natureofcode.com/book/chapter-1-vectors/#19-static-vs-non-static-functions)
+
+[Exercise 1.7](http://natureofcode.com/book/chapter-1-vectors/#exercise-17)
+
+### 1.10 Interactivity with Acceleration
+[Book](http://natureofcode.com/book/chapter-1-vectors/#110-interactivity-with-acceleration)
+
+[Example 1.10: Accelerating towards the mouse](http://natureofcode.com/book/chapter-1-vectors/#chapter01_example10)
+
+[Exercise 1.8](http://natureofcode.com/book/chapter-1-vectors/#exercise-18)
+
+[Example 1.11: Array of movers accelerating towards the mouse](http://natureofcode.com/book/chapter-1-vectors/#chapter01_example11)
+
+[The Ecosystem Project - Step 1 Exercise](http://natureofcode.com/book/chapter-1-vectors/#the-ecosystem-project)
