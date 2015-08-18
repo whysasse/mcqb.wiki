@@ -321,6 +321,12 @@ Este arquivo não está completo. Eu gostaria de ter um lugar com links para tod
 ### 4.5 A System of Systems
 [Book](http://natureofcode.com/book/chapter-4-particle-systems/#45-a-system-of-systems)
 
+[Example 4.4: System of systems](http://natureofcode.com/book/chapter-4-particle-systems/#chapter04_example4)
+
+[Exercise 4.5](http://natureofcode.com/book/chapter-4-particle-systems/#exercise-45)
+
+[Exercise 4.6](http://natureofcode.com/book/chapter-4-particle-systems/#exercise-46)
+
 ### 4.6 Inheritance and Polymorphism: An Introduction
 [Book](http://natureofcode.com/book/chapter-4-particle-systems/#46-inheritance-and-polymorphism-an-introduction)
 
@@ -330,20 +336,48 @@ Este arquivo não está completo. Eu gostaria de ter um lugar com links para tod
 ### 4.8 Particles with Inheritance
 [Book](http://natureofcode.com/book/chapter-4-particle-systems/#48-particles-with-inheritance)
 
+[Exercise 4.7](http://natureofcode.com/book/chapter-4-particle-systems/#exercise-47)
+
 ### 4.9 Polymorphism Basics
 [Book](http://natureofcode.com/book/chapter-4-particle-systems/#49-polymorphism-basics)
 
 ### 4.10 Particle Systems with Polymorphism
 [Book](http://natureofcode.com/book/chapter-4-particle-systems/#410-particle-systems-with-polymorphism)
 
+[Example 4.5: Particle system inheritance and polymorphism](http://natureofcode.com/book/chapter-4-particle-systems/#chapter04_example5)
+
+[Exercise 4.8](http://natureofcode.com/book/chapter-4-particle-systems/#exercise-48)
+
 ### 4.11 Particle Systems with Forces
 [Book](http://natureofcode.com/book/chapter-4-particle-systems/#411-particle-systems-with-forces)
+
+[Example 4.6: Particle system with forces](http://natureofcode.com/book/chapter-4-particle-systems/#chapter04_example6)
 
 ### 4.12 Particle Systems with Repellers
 [Book](http://natureofcode.com/book/chapter-4-particle-systems/#412-particle-systems-with-repellers)
 
+[Example 4.7: ParticleSystem with repeller](http://natureofcode.com/book/chapter-4-particle-systems/#chapter04_example7)
+
+[Exercise 4.9](http://natureofcode.com/book/chapter-4-particle-systems/#exercise-49)
+
+[Exercise 4.10](http://natureofcode.com/book/chapter-4-particle-systems/#exercise-410)
+
 ### 4.13 Image Textures and Additive Blending
 [Book](http://natureofcode.com/book/chapter-4-particle-systems/#413-image-textures-and-additive-blending)
+
+[Example 4.8: Image texture particle system](http://natureofcode.com/book/chapter-4-particle-systems/#chapter04_example8)
+
+[Exercise 4.11](http://natureofcode.com/book/chapter-4-particle-systems/#exercise-411)
+
+[Exercise 4.12](http://natureofcode.com/book/chapter-4-particle-systems/#exercise-412)
+
+[Example 4.9: Additive blending](http://natureofcode.com/book/chapter-4-particle-systems/#chapter04_example9)
+
+[Exercise 4.13](http://natureofcode.com/book/chapter-4-particle-systems/#exercise-413)
+
+[Exercise 4.14](http://natureofcode.com/book/chapter-4-particle-systems/#exercise-414)
+
+[The Ecosystem Project - Step 4 Exercise](http://natureofcode.com/book/chapter-4-particle-systems/#the-ecosystem-project)
 
 ## Chapter 5.  Physics Libraries
 [Book](http://natureofcode.com/book/chapter-5-physics-libraries/)
@@ -366,8 +400,14 @@ Este arquivo não está completo. Eu gostaria de ter um lugar com links para tod
 ### 5.6 Three’s Company: Bodies and Shapes and Fixtures
 [Book](http://natureofcode.com/book/chapter-5-physics-libraries/#56-threes-company-bodies-and-shapes-and-fixtures)
 
+[Exercise 5.1](http://natureofcode.com/book/chapter-5-physics-libraries/#exercise-51)
+
 ### 5.7  Box2D and Processing: Reunited and It Feels So Good
 [Book](http://natureofcode.com/book/chapter-5-physics-libraries/#57-box2d-and-processing-reunited-and-it-feels-so-good)
+
+[Example 5.1: A comfortable and cozy Processing sketch that needs a little Box2D](http://natureofcode.com/book/chapter-5-physics-libraries/#chapter05_example1)
+
+[Exercise 5.2](http://natureofcode.com/book/chapter-5-physics-libraries/#exercise-52)
 
 ### 5.8  Fixed Box2D Objects
 [Book](http://natureofcode.com/book/chapter-5-physics-libraries/#58-fixed-box2d-objects)
