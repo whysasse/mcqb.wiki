@@ -1,6 +1,8 @@
 # MCQB!!!!
 *Um ishquienta pra quando começar o pishca-pishca!*
 
+**[Índice de Conteúdos](Índice-de-Conteúdos.md)**
+
 ## Idéia geral 
 Um projeto em comum entre o Ennio e o Fá pra brincar de processing. Já tivemos essa idéia há anos mas nunca vingou. Agora queremos fazer acontecer! 
 
@@ -8,12 +10,10 @@ Queremos usar o livro [Nature of Code](http://natureofcode.com) como guia para c
 
 Existem também os [vídeos](https://vimeo.com/channels/natureofcode) do livro.
 
-## IMPORTANTE!
-O código do livro está em Processing 1, que nem sempre funciona em Processing 2 (a última versão disponível). Dá para baixar o código atualizado do [git do código do livro](https://github.com/shiffman/The-Nature-of-Code-Examples.git).
+### Algumas idéias de projeto:
+- [Besouros](Idéias/Besouros.md): ambiente onde insetos evoluem e interagem
+- [Emotions](Idéias/Emotions.md): ambiente onde emoções evoluem e interagem
+- [Photoshitting](Idéias/Photoshitting.md): fotos que vão sendo processadas e modificadas pouco a pouco
 
-## Sugestões de apps
-- Fá está usando o Atom como editor de código não-procéssico. É feito pelo GitHub e integra bem com git, tipo marcando no código a linha que foi alterada. 
-    - instalação: https://atom.io/packages/processing
-    - language highlight: https://atom.io/packages/processing-language
-    - para rodar um sketch, control-alt-b
-- Fá testou as apps do GitHub e SourceTree para gerenciar commits, push e pull por interface gráfica, pra não usar linha de comando. Fá gosta mais do SourceTree, mas é questão de acostumar.
+## IMPORTANTE!
+O código do livro está em Processing 1, que nem sempre funciona em Processing 2 ou 3 (a última versão disponível). Dá para baixar o código atualizado do [git do código do livro](https://github.com/shiffman/The-Nature-of-Code-Examples.git).
