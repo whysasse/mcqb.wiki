@@ -2,7 +2,7 @@
 *Um ishquienta pra quando começar o pishca-pishca!*
 
 ## Conteúdo
-- **[Índice de Conteúdos](https://github.com/whysasse/mcqb/wiki/Índice-de-Conteúdos)**
+- **[Indice de Conteúdos](https://github.com/whysasse/mcqb/wiki/Indice-de-Conteudos)**
 - [Esquema de organização](https://www.mindomo.com/mindmap/67eb122c4f1e4956bcdf4c58d28a6539) do código, do Wiki e das páginas (site)
 - [[Como incluir sketches numa página| Como incluir sketches numa página]]
 - [[Como criar páginas com o Jekyll|Como criar páginas com o Jekyll]]
