@@ -10,3 +10,50 @@ Como o wiki do gitHub não oferece muitas opções de estrutura, tomamos algumas
 * Sempre que possível, agrupar páginas sobre o mesmo assunto. Isso ajuda a diminuir a estrutura do wiki;
 * Caso uma página sobre um assunto seja difícil de gerenciar, então quebramos essa página em diversas páginas separadas com o prefixo do assunto. Exemplo: [Ideias] Nome da ideia;
 * Páginas do wiki não devem ter acentos no nome (isso dá problemas na hora de fazer links e na hora de exibir no índice de páginas);
+
+# Estrutura dos arquivos de código
+
+Vamos seguir a estrutura de capítulos do livro mas vamos criar uma pasta separada para o projeto Ecosystem. Desta forma acharemos os exercícios com facilidade ao mesmo tempo que mantemos todos os arquivos do projeto Ecosystem em um lugar unificado.
+
+## Nomenclatura
+
+livro-mcqb
+
+-> chp01
+
+----> exercise01
+
+--------> exercise01.pde
+
+----> example01
+
+--------> example01.pde
+
+----> exercise02
+
+--------> exercise02.pde
+
+----> exercise02-va01 (-vaXX para variações)
+
+--------> exercise02-va01.pde
+
+----> exercise03
+
+--------> exercise03.pde
+
+-> chp02
+
+----> ...
+
+ecosystem
+
+-> mcqb-chp01
+
+----> mcqb-chp01.pde
+
+-> mcqb-chp02
+
+----> mcqb-chp02.pde
+
+README.md
+
