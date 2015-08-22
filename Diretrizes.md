@@ -17,7 +17,7 @@ Vamos seguir a estrutura de capítulos do livro mas vamos criar uma pasta separa
 
 ## Nomenclatura
 
-livro-mcqb
+[livro-mcqb]
 
 -> chp01
 
@@ -45,7 +45,7 @@ livro-mcqb
 
 ----> ...
 
-ecosystem
+[ecosystem]
 
 -> mcqb-chp01
 
@@ -55,5 +55,12 @@ ecosystem
 
 ----> mcqb-chp02.pde
 
-README.md
+[README.md]
 
+# Issues
+
+As issues servem tanto para resolver problemas do código como para documentar coisas no wiki.
+
+* Labels: identificam o tipo de problema. Exemplo: bug/melhoria/questão
+* Milestones: identificam a que parte do projeto se refere. Exemplo: setup inicial; livro; mcqb; projeto-paralelo01; etc
+* Colocamos o capítulo do livro no título da issue
