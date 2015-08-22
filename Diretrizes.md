@@ -1,0 +1,12 @@
+# Wiki
+
+Este wiki é estruturado de forma a explicar o projeto para uma pessoa que nunca teve contato com o MCQB.
+Aqui registramos as diretrizes, idéias, problemas, soluções e quaisquer assuntos que sejam relevantes ao contexto do projeto.
+
+## Estrutura do Wiki
+
+Como o wiki do gitHub não oferece muitas opções de estrutura, tomamos algumas decisões para nos ajudar a estruturar as páginas:
+
+* Sempre que possível, agrupar páginas sobre o mesmo assunto. Isso ajuda a diminuir a estrutura do wiki;
+* Caso uma página sobre um assunto seja difícil de gerenciar, então quebramos essa página em diversas páginas separadas com o prefixo do assunto. Exemplo: [Ideias] Nome da ideia;
+* Páginas do wiki não devem ter acentos no nome (isso dá problemas na hora de fazer links e na hora de exibir no índice de páginas);
