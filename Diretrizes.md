@@ -9,7 +9,7 @@ Como o wiki do gitHub não oferece muitas opções de estrutura, tomamos algumas
 
 * Sempre que possível, agrupar páginas sobre o mesmo assunto. Isso ajuda a diminuir a estrutura do wiki;
 * Caso uma página sobre um assunto seja difícil de gerenciar, então quebramos essa página em diversas páginas separadas com o prefixo do assunto. Exemplo: [Ideias] Nome da ideia;
-* Páginas do wiki não devem ter acentos no nome (isso dá problemas na hora de fazer links e na hora de exibir no índice de páginas);
+* Páginas do wiki não devem ter acentos no nome. Isso dá problemas na hora de fazer links e na hora de exibir no índice de páginas. É que o wiki diferencia letras acentuadas das não acentuadas, então se mudar o nome de uma página precisa mudar os links pra ela.
 
 # Estrutura dos arquivos de código
 
