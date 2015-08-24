@@ -14,8 +14,7 @@ Veja algumas [[referências|Referencias]] de outros projetos que nos inspiram e 
 ## Meta
 - [[Diretrizes]] gerais do projeto prar documentar as políticas de uso do wiki, da estrutura de arquivos e de uso das *issues*
 - [Esquema de organização](https://www.mindomo.com/mindmap/67eb122c4f1e4956bcdf4c58d28a6539) do código, do Wiki, das páginas do site e demais componentes do projeto
-- [[Como incluir sketches numa pagina]]
-- [[Como criar paginas com o Jekyll]]
+- [[Diretrizes para o site]] de nosso projeto
 
 ## Arquivo
 Questões resolvidas: 
