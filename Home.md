@@ -2,7 +2,7 @@
 *Um ishquienta pra quando começar o pishca-pishca!*
 
 ## Conteúdo
-- [[Indice do Livro]] (estamos em https://github.com/whysasse/mcqb/wiki/Indice-do-Livro#14-more-vector-math)
+- [[Indice do Livro]]
 - [Esquema de organização](https://www.mindomo.com/mindmap/67eb122c4f1e4956bcdf4c58d28a6539) do código, do Wiki e das páginas (site)
 - [[Como incluir sketches numa pagina]]
 - [[Como criar paginas com o Jekyll]]
