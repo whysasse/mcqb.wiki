@@ -1,3 +1,5 @@
+**Nós escolhemos o gitHub como servidor**
+
 Temos algumas opções de servidor git. Aqui estão algumas características de cada um para decidirmos qual usar. 
 
 ## GitHub
