@@ -2,10 +2,10 @@
 *Um ishquienta pra quando começar o pishca-pishca!*
 
 ## Conteúdo
-- **[Índice de Conteúdos](https://github.com/whysasse/mcqb/wiki/Indice-de-Conteudos)**
+- [[Indice do Livro]]
 - [Esquema de organização](https://www.mindomo.com/mindmap/67eb122c4f1e4956bcdf4c58d28a6539) do código, do Wiki e das páginas (site)
-- [[Como incluir sketches numa página| Como incluir sketches numa pagina]]
-- [[Como criar páginas com o Jekyll|Como criar paginas com o Jekyll]]
+- [[Como incluir sketches numa pagina]]
+- [[Como criar paginas com o Jekyll]]
 
 ## Idéia geral
 Um projeto em comum entre o Ennio e o Fá pra brincar de processing. Já tivemos essa idéia há anos mas nunca vingou. Agora queremos fazer acontecer!
