@@ -7,7 +7,8 @@
 ## @mothgenerator
 ![mothgenerator](images/mothgenerator.png)
 
-A Twitter Bot That Generates Beautiful, Imaginary Moths
+> A Twitter Bot That Generates Beautiful, Imaginary Moths
+
 * [Página oficial no Twitter](https://twitter.com/mothgenerator)
 * [Matéria na Hyperallergic](http://hyperallergic.com/222029/a-twitter-bot-that-generates-beautiful-imaginary-moths/)
 * "To yield the mish-mashed names, Pipkin programmed a web crawler to collect around 4,000 real, English moth names and 10,000 Latin ones; while the program often matches whole English nouns with adjectives, the Latin words get spliced into phonemes, shuffled around, and pulled together so the linguistic bits form mostly gobbledygook."
@@ -15,5 +16,11 @@ A Twitter Bot That Generates Beautiful, Imaginary Moths
 ## inflorescence.city
 ![inflorescence.city](images/inflorescencecity.png)
 
-"[...] online metropolis that engages with random text and image generation" (Claire Voon, [Hyperallergic](http://hyperallergic.com/222029/a-twitter-bot-that-generates-beautiful-imaginary-moths/))
+> "[...] online metropolis that engages with random text and image generation" (Claire Voon, [Hyperallergic](http://hyperallergic.com/222029/a-twitter-bot-that-generates-beautiful-imaginary-moths/))
+
 * [Página oficial](http://inflorescence.city)
+
+## HYPE_processing
+> HYPE_processing, is a collection of classes that performs heavy lifting tasks while using a minimal amount of code writing.
+
+* [Página oficial](http://www.hypeframework.org)
