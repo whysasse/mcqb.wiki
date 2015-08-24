@@ -1,5 +1,8 @@
 Este arquivo não está completo. Eu gostaria de ter um lugar com links para todo o conteúdo – incluindo exemplos e exercícios. Vou incluir capítulos conforme nós evoluirmos no processo.
 
+## IMPORTANTE!
+O código do livro está em Processing 1, que nem sempre funciona em Processing 2 ou 3 (a última versão disponível). Dá para baixar o código atualizado do [git do código do livro](https://github.com/shiffman/The-Nature-of-Code-Examples.git).
+
 ## Introduction
 [Book](http://natureofcode.com/book/introduction/) | [Video](https://vimeo.com/58388167)
 
