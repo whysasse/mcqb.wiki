@@ -1,9 +1,9 @@
-# Wiki
+## Wiki
 
 Este wiki é estruturado de forma a explicar o projeto para uma pessoa que nunca teve contato com o MCQB.
 Aqui registramos as diretrizes, idéias, problemas, soluções e quaisquer assuntos que sejam relevantes ao contexto do projeto.
 
-## Estrutura do Wiki
+### Estrutura do Wiki
 
 Como o wiki do gitHub não oferece muitas opções de estrutura, tomamos algumas decisões para nos ajudar a estruturar as páginas:
 
@@ -11,12 +11,12 @@ Como o wiki do gitHub não oferece muitas opções de estrutura, tomamos algumas
 * Caso uma página sobre um assunto seja difícil de gerenciar, então quebramos essa página em diversas páginas separadas com o prefixo do assunto. Exemplo: [Ideias] Nome da ideia;
 * Páginas do wiki não devem ter acentos no nome. Isso dá problemas na hora de fazer links e na hora de exibir no índice de páginas. É que o wiki diferencia letras acentuadas das não acentuadas, então se mudar o nome de uma página precisa mudar os links pra ela.
 
-# Estrutura dos arquivos de código
+## Estrutura dos arquivos de código
 
 Vamos seguir a estrutura de capítulos do livro mas vamos criar uma pasta separada para o projeto Ecosystem. Desta forma acharemos os exercícios com facilidade ao mesmo tempo que mantemos todos os arquivos do projeto Ecosystem em um lugar unificado.
 
-## Nomenclatura
-
+### Nomenclatura
+````
 [livro-mcqb]
 
 -> chp01
@@ -56,11 +56,17 @@ Vamos seguir a estrutura de capítulos do livro mas vamos criar uma pasta separa
 ----> mcqb-chp02.pde
 
 [README.md]
+````
 
-# Issues
+## Issues
 
 As issues servem tanto para resolver problemas do código como para documentar coisas no wiki.
 
 * Labels: identificam o tipo de problema. Exemplo: bug/melhoria/questão
 * Milestones: identificam a que parte do projeto se refere. Exemplo: setup inicial; livro; mcqb; projeto-paralelo01; etc
 * Colocamos o capítulo do livro no título da issue
+
+## Assets (Adobe CC)
+
+- Os arquivos .PSD, .AI e outros arquivos grandes serão armazenados fora do GitHub, em um [diretório compartilhado](https://assets.adobe.com/files?location=https%3A%2F%2Fcc-us1-prod.adobesc.com%2Fapi%2Fv1%2Fmounts%2F627537a7-0237-4d3e-8b9d-37f79ca699d0) do Adobe Creative Cloud.
+- Neste mesmo diretório colocaremos as diversas imagens que forem geradas pelos sketches, até escolhermos aquelas que farão parte de um post de blog, por exemplo. 
