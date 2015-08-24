@@ -1,11 +1,41 @@
 ## Ideia geral
 Criamos um [site](http://whysasse.github.io/mcqb/) para divulgar alguns produtos do nosso projeto. 
 
-Decidimos usar o [GitHub Pages](https://pages.github.com) para servir este site, pela praticidade de atualização e por questões de segurança. 
+Decidimos usar o [GitHub Pages](https://pages.github.com) para servir este site, pela praticidade de atualização e por questões de segurança. O GitHub Pages usa o Jekyll para processar arquivos estáticos .md e criar os arquivos .html. 
 
 Vamos usar o template [Hyde](http://hyde.getpoole.com) como ponto de partida. Por enquanto vamos usar o template cru, mas temos planos de melhorar depois. Queremos, por exemplo, incluir thumbnails em cada post. 
 
-## Referências para uso do Jekyll
+### Como configurar o Jekyll localmente
+Para poder verificar o site antes de commitar as mudanças, é preciso instalar o Jekyll e ter ele rodando. Para instalar, faça o seguinte: 
+
+1. Verifique a versão do Ruby
+    - Abra um terminal e use o comando `ruby --version`. Deve ser maior que 2.0.0.
+1. Instale o Bundler.
+    - Rode no terminal o comando `sudo gem install bundler`
+1. Mude para o diretório `mcqb` e para o branch `gh-pages` (dá pra fazer isto pela app do GitHub). Você deve ver os arquivos do site. 
+1. Crie um arquivo chamado `Gemfile` na raiz. Dentro dele, coloque as seguintes linhas e só:
+    - `source 'https://rubygems.org'`
+    - `gem 'github-pages'`
+1. Salve e feche o arquivo. 
+1. Rode este comando no terminal: `bundle install`
+    - Pode ser que no meio do caminho ela peça sua senha. Entre com a senha e continue. 
+1. Senta e espera. Quando terminar de instalar tudo, você já pode usar o Jekyll! 
+
+### Para rodar o Jekyll localmente
+- Rode o seguinte comando no terminal dentro do diretório local do site: `bundle exec jekyll serve`
+- Abra o endereço indicado num browser e voilà! 
+
+Para terminar o servidor Jekyll, use `ctrl+c`. **Cuidado: não é command, é control!**
+
+### Para atualizar o Jekyll
+Rode o seguinte comando no terminal dentro do diretório local do site: `bundle update`
+
+### IMPORTANTE!!!
+Para evitar problemas com o GitHub Pages, as seguintes linhas devem ser comentadas no arquivo `_config.yml`:
+- `url`
+- `baseurl`
+
+### Referências para uso do Jekyll
 - [Using Jekyll with Pages](https://help.github.com/articles/using-jekyll-with-pages/)
 - [Build A Blog With Jekyll And GitHub Pages](http://www.smashingmagazine.com/2014/08/build-blog-jekyll-github-pages/)
 - [Poole, um template para Jekyll](http://getpoole.com): uma boa forma de começar!
@@ -13,16 +43,11 @@ Vamos usar o template [Hyde](http://hyde.getpoole.com) como ponto de partida. Po
 
 ## Como incluir sketches numa pagina
 
-Use o **[processing.js](http://processingjs.org/articles/p5QuickStart.html)** da seguinte forma:
- 
-1. Baixe o script do site processingjs.com
-2. Coloque este script em seu site
-3. Inclua uma chamada para este script no head da página
-4. Inclua a tag `<canvas>` no corpo da página com a referência para o .pde de seu sketch.
+Estamos usando o **[processing.js](http://processingjs.org/articles/p5QuickStart.html)**. Os [exemplos do site do Processing](https://processing.org/examples/) usam este método. 
 
-Os [exemplos do site do Processing](https://processing.org/examples/) usam este método. 
+A chamada para este script já foi incluída no head da página. Só é preciso incluir a tag `<canvas>` no corpo da página com a referência para o .pde de seu sketch. Veja o código abaixo.
 
-### Código mínimo da página
+### Exemplo de código mínimo
 ```html
 <!DOCTYPE html>
 <html>
