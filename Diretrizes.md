@@ -13,7 +13,17 @@ Como o wiki do gitHub não oferece muitas opções de estrutura, tomamos algumas
 
 ## Estrutura dos arquivos de código
 
-Vamos seguir a estrutura de capítulos do livro mas vamos criar uma pasta separada para o projeto Ecosystem. Desta forma acharemos os exercícios com facilidade ao mesmo tempo que mantemos todos os arquivos do projeto Ecosystem em um lugar unificado.
+Dividimos o repositório da seguinte forma:
+
+**master** — dedicado ao Ecosystem Project
+
+**mcqb-ennio** – exercícios e variações do Ennio
+
+**mcqb-fabio** – exercícios e variações do Fabio
+
+E claro que sempre que houver a necessidade, criamos um branch do master para testes e depois fazemos um merge.
+
+Para os branches pessoais, vamos seguir a estrutura de capítulos do livro. E para o projeto Ecosystem, vamos seguir pelo número dos exercícios. Veja nomenclatura abaixo.
 
 ### Nomenclatura
 ````
@@ -70,3 +80,12 @@ As issues servem tanto para resolver problemas do código como para documentar c
 
 - Os arquivos .PSD, .AI e outros arquivos grandes serão armazenados fora do GitHub, em um [diretório compartilhado](https://assets.adobe.com/files?location=https%3A%2F%2Fcc-us1-prod.adobesc.com%2Fapi%2Fv1%2Fmounts%2F627537a7-0237-4d3e-8b9d-37f79ca699d0) do Adobe Creative Cloud.
 - Neste mesmo diretório colocaremos as diversas imagens que forem geradas pelos sketches, até escolhermos aquelas que farão parte de um post de blog, por exemplo. 
+
+# Reuniões
+
+Vamos começar nos reunindo semanalmente por Skype (data a se estabelecer).
+
+A cada encontro, revemos o que foi feito da semana que passou e estabelecemos novas tarefas para a semana seguinte.
+
+No caso de um de nós não acompanhar a progressão dos exercícios, então o outro que está adiantado deverá esperar produzindo variações de exercícios já existentes.
+
