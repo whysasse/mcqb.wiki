@@ -2,6 +2,7 @@
 - [[Referências|Referencias]]
 - [[Ideias]]
 - [[Índice do livro|Indice do livro]]
+- [[Bugs-e-Problemas]]
 
 Meta
 - [[Diretrizes do projeto|Diretrizes]]
