@@ -1,0 +1,1 @@
+Nesta página, documentamos quaisquer bugs e problemas relevantes para o projeto.
