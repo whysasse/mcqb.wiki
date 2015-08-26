@@ -92,3 +92,7 @@ No caso de um de nós não acompanhar a progressão dos exercícios, então o ou
 # Bugs e Problemas
 
 Sempre que houver algum bug ou problema que afete o trabalho deste projeto, vamos documentar na página de [[bugs e problemas|Bugs-e-Problemas]].
+
+# Atualização do Índice do Livro
+
+Sempre que concluirmos um exercício ou variação de um exercício, vamos adicionar um link da página do site para o [[Índice do livro|Indice do livro]].
