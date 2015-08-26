@@ -1,3 +1,10 @@
+## Blogs/tumblrs
+- http://trcreativecoding.tumblr.com
+- http://patrikhuebner.tumblr.com
+- http://p5art.tumblr.com
+- http://sasj.tumblr.com
+- http://codetoform.tumblr.com
+
 ## Collide
 - https://vimeo.com/125531986
 - http://www.kristofferwmikkelsen.com/work/
