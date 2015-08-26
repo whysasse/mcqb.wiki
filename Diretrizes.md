@@ -89,3 +89,6 @@ A cada encontro, revemos o que foi feito da semana que passou e estabelecemos no
 
 No caso de um de nós não acompanhar a progressão dos exercícios, então o outro que está adiantado deverá esperar produzindo variações de exercícios já existentes.
 
+# Bugs e Problemas
+
+Sempre que houver algum bug ou problema que afete o trabalho deste projeto, vamos documentar na página de [[bugs e problemas|Bugs-e-Problemas]].
