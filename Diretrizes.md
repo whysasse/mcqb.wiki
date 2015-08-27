@@ -1,3 +1,7 @@
+## Versão do Processing
+
+Processing v3.0 beta
+
 ## Wiki
 
 Este wiki é estruturado de forma a explicar o projeto para uma pessoa que nunca teve contato com o MCQB.
@@ -81,7 +85,7 @@ As issues servem tanto para resolver problemas do código como para documentar c
 - Os arquivos .PSD, .AI e outros arquivos grandes serão armazenados fora do GitHub, em um [diretório compartilhado](https://assets.adobe.com/files?location=https%3A%2F%2Fcc-us1-prod.adobesc.com%2Fapi%2Fv1%2Fmounts%2F627537a7-0237-4d3e-8b9d-37f79ca699d0) do Adobe Creative Cloud.
 - Neste mesmo diretório colocaremos as diversas imagens que forem geradas pelos sketches, até escolhermos aquelas que farão parte de um post de blog, por exemplo. 
 
-# Reuniões
+## Reuniões
 
 Vamos começar nos reunindo semanalmente por Skype (data a se estabelecer).
 
@@ -89,10 +93,10 @@ A cada encontro, revemos o que foi feito da semana que passou e estabelecemos no
 
 No caso de um de nós não acompanhar a progressão dos exercícios, então o outro que está adiantado deverá esperar produzindo variações de exercícios já existentes.
 
-# Bugs e Problemas
+## Bugs e Problemas
 
 Sempre que houver algum bug ou problema que afete o trabalho deste projeto, vamos documentar na página de [[bugs e problemas|Bugs-e-Problemas]].
 
-# Atualização do Índice do Livro
+## Atualização do Índice do Livro
 
 Sempre que concluirmos um exercício ou variação de um exercício, vamos adicionar um link da página do site para o [[Índice do livro|Indice do livro]].
