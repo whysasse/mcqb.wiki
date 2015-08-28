@@ -19,7 +19,7 @@ O código do livro está em Processing 1, que nem sempre funciona em Processing 
 [Exercise I.1](http://natureofcode.com/book/introduction/#exercise-i1)
 
 ### I.3 Probability and Non-Uniform Distributions
-[Book](http://natureofcode.com/book/introduction/#i3-probability-and-non-uniform-distributions) | [Video](https://vimeo.com/58400734)
+[Book](http://natureofcode.com/book/introduction/#i3-probability-and-non-uniform-distributions) | [Video](https://vimeo.com/channels/natureofcode/58400734)
 
 [Exercise I.2](http://natureofcode.com/book/introduction/#exercise-i2)
 
@@ -28,7 +28,7 @@ O código do livro está em Processing 1, que nem sempre funciona em Processing 
 [Exercise I.3](http://natureofcode.com/book/introduction/#exercise-i3)
 
 ### I.4 A Normal Distribution of Random Numbers
-[Book](http://natureofcode.com/book/introduction/#i4-a-normal-distribution-of-random-numbers) | [Video](https://vimeo.com/58489018)
+[Book](http://natureofcode.com/book/introduction/#i4-a-normal-distribution-of-random-numbers) | [Video](https://vimeo.com/channels/natureofcode/58489018)
 
 [Example I.4: Gaussian distribution](http://natureofcode.com/book/introduction/#intro_example4)
 
@@ -37,12 +37,12 @@ O código do livro está em Processing 1, que nem sempre funciona em Processing 
 [Exercise I.5](http://natureofcode.com/book/introduction/#exercise-i5)
 
 ### I.5 A Custom Distribution of Random Numbers
-[Book](http://natureofcode.com/book/introduction/#i5-a-custom-distribution-of-random-numbers) | [Video](https://vimeo.com/58490313)
+[Book](http://natureofcode.com/book/introduction/#i5-a-custom-distribution-of-random-numbers) | [Video](https://vimeo.com/channels/natureofcode/58490313)
 
 [Exercise I.6](http://natureofcode.com/book/introduction/#exercise-i6)
 
 ### I.6 Perlin Noise (A Smoother Approach)
-[Book](http://natureofcode.com/book/introduction/#i6-perlin-noise-a-smoother-approach) | [Video](https://vimeo.com/58492076)
+[Book](http://natureofcode.com/book/introduction/#i6-perlin-noise-a-smoother-approach) | [Video](https://vimeo.com/channels/natureofcode/58492076)
 
 [Example I.5: Perlin noise walker](http://natureofcode.com/book/introduction/#intro_example5)
 
@@ -60,7 +60,7 @@ O código do livro está em Processing 1, que nem sempre funciona em Processing 
 [Book](http://natureofcode.com/book/introduction/#i7-onward)
 
 ## Chapter 1. Vectors
-[Book](http://natureofcode.com/book/chapter-1-vectors) | [Video](https://vimeo.com/58734251)
+[Book](http://natureofcode.com/book/chapter-1-vectors) | [Video](https://vimeo.com/channels/natureofcode/58734251)
 
 ### 1.1 Vectors, You Complete Me
 [Book](http://natureofcode.com/book/chapter-1-vectors/#11-vectors-you-complete-me)
