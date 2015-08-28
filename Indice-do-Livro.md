@@ -415,20 +415,56 @@ O código do livro está em Processing 1, que nem sempre funciona em Processing 
 ### 5.8  Fixed Box2D Objects
 [Book](http://natureofcode.com/book/chapter-5-physics-libraries/#58-fixed-box2d-objects)
 
+[Example 5.2: Falling boxes hitting boundaries](http://natureofcode.com/book/chapter-5-physics-libraries/#chapter05_example2)
+
 ### 5.9  A Curvy Boundary
 [Book](http://natureofcode.com/book/chapter-5-physics-libraries/#59-a-curvy-boundary)
+
+[Example 5.3: ChainShape with three hard-coded vertices](http://natureofcode.com/book/chapter-5-physics-libraries/#chapter05_example3)
+
+[Exercise 5.3](http://natureofcode.com/book/chapter-5-physics-libraries/#exercise-53)
 
 ### 5.10  Complex Forms
 [Book](http://natureofcode.com/book/chapter-5-physics-libraries/#510-complex-forms)
 
+[Example 5.4: Polygon shapes](http://natureofcode.com/book/chapter-5-physics-libraries/#chapter05_example4)
+
+[Exercise 5.4](http://natureofcode.com/book/chapter-5-physics-libraries/#exercise-54)
+
+[Example 5.5: Polygon shapes](http://natureofcode.com/book/chapter-5-physics-libraries/#chapter05_example5)
+
+[Exercise 5.5](http://natureofcode.com/book/chapter-5-physics-libraries/#exercise-55)
+
 ### 5.11 Feeling Attached—Box2D Joints
 [Book](http://natureofcode.com/book/chapter-5-physics-libraries/#511-feeling-attachedbox2d-joints)
+
+[Example 5.6: DistanceJoint](http://natureofcode.com/book/chapter-5-physics-libraries/#chapter05_example6)
+
+[Exercise 5.6](http://natureofcode.com/book/chapter-5-physics-libraries/#exercise-56)
+
+[Example 5.7: Spinning Windmill](http://natureofcode.com/book/chapter-5-physics-libraries/#chapter05_example7)
+
+[Exercise 5.7](http://natureofcode.com/book/chapter-5-physics-libraries/#exercise-57)
+
+[Example 5.8: MouseJoint demonstration](http://natureofcode.com/book/chapter-5-physics-libraries/#chapter05_example8)
+
+[Exercise 5.8](http://natureofcode.com/book/chapter-5-physics-libraries/#exercise-58)
+
+[Exercise 5.9](http://natureofcode.com/book/chapter-5-physics-libraries/#exercise-59)
 
 ### 5.12 Bringing It All Back Home to Forces
 [Book](http://natureofcode.com/book/chapter-5-physics-libraries/#512-bringing-it-all-back-home-to-forces)
 
+[Exercise 5.10](http://natureofcode.com/book/chapter-5-physics-libraries/#exercise-510)
+
 ### 5.13 Collision Events
 [Book](http://natureofcode.com/book/chapter-5-physics-libraries/#513-collision-events)
+
+[Example 5.9: CollisionListening](http://natureofcode.com/book/chapter-5-physics-libraries/#chapter05_example9)
+
+[Exercise 5.11](http://natureofcode.com/book/chapter-5-physics-libraries/#exercise-511)
+
+[Exercise 5.12](http://natureofcode.com/book/chapter-5-physics-libraries/#exercise-512)
 
 ### 5.14 A Brief Interlude—Integration Methods
 [Book](http://natureofcode.com/book/chapter-5-physics-libraries/#514-a-brief-interludeintegration-methods)
@@ -442,14 +478,34 @@ O código do livro está em Processing 1, que nem sempre funciona em Processing 
 ### 5.17 Putting It All Together: A Simple Interactive Spring
 [Book](http://natureofcode.com/book/chapter-5-physics-libraries/#517-putting-it-all-together-a-simple-interactive-spring)
 
+[Example 5.10: Simple Spring with toxiclibs](http://natureofcode.com/book/chapter-5-physics-libraries/#chapter05_example10)
+
 ### 5.18 Connected Systems, Part I: String
 [Book](http://natureofcode.com/book/chapter-5-physics-libraries/#518-connected-systems-part-i-string)
+
+[Example 5.11: Soft swinging pendulum](http://natureofcode.com/book/chapter-5-physics-libraries/#chapter05_example11)
+
+[Exercise 5.13](http://natureofcode.com/book/chapter-5-physics-libraries/#exercise-513)
 
 ### 5.19 Connected Systems, Part II: Force-Directed Graph
 [Book](http://natureofcode.com/book/chapter-5-physics-libraries/#519-connected-systems-part-ii-force-directed-graph)
 
+[Example 5.12: Cluster](http://natureofcode.com/book/chapter-5-physics-libraries/#chapter05_example12)
+
+[Exercise 5.14](http://natureofcode.com/book/chapter-5-physics-libraries/#exercise-514)
+
+[Exercise 5.15](http://natureofcode.com/book/chapter-5-physics-libraries/#exercise-515)
+
 ### 5.20 Attraction and Repulsion Behaviors
 [Book](http://natureofcode.com/book/chapter-5-physics-libraries/#520-attraction-and-repulsion-behaviors)
+
+[Example 5.13: Attraction/Repulsion](http://natureofcode.com/book/chapter-5-physics-libraries/#chapter05_example13)
+
+[Exercise 5.16](http://natureofcode.com/book/chapter-5-physics-libraries/#exercise-516)
+
+[Exercise 5.17](http://natureofcode.com/book/chapter-5-physics-libraries/#exercise-517)
+
+[The Ecosystem Project - Step 5 Exercise](http://natureofcode.com/book/chapter-5-physics-libraries/#the-ecosystem-project)
 
 ## Chapter 6.  Autonomous Agents
 [Book](http://natureofcode.com/book/chapter-6-autonomous-agents/)
@@ -463,23 +519,57 @@ O código do livro está em Processing 1, que nem sempre funciona em Processing 
 ### 6.3  The Steering Force
 [Book](http://natureofcode.com/book/chapter-6-autonomous-agents/#63-the-steering-force)
 
+[Example 6.1: Seeking a target](http://natureofcode.com/book/chapter-6-autonomous-agents/#chapter06_example1)
+
+[Exercise 6.1](http://natureofcode.com/book/chapter-6-autonomous-agents/#exercise-61)
+
+[Exercise 6.2](http://natureofcode.com/book/chapter-6-autonomous-agents/#exercise-62)
+
+[Exercise 6.3](http://natureofcode.com/book/chapter-6-autonomous-agents/#exercise-63)
+
 ### 6.4  Arriving Behavior
 [Book](http://natureofcode.com/book/chapter-6-autonomous-agents/#64-arriving-behavior)
+
+[Example 6.2: Arrive steering behavior](http://natureofcode.com/book/chapter-6-autonomous-agents/#chapter06_example2)
 
 ### 6.5 Your Own Desires: Desired Velocity
 [Book](http://natureofcode.com/book/chapter-6-autonomous-agents/#65-your-own-desires-desired-velocity)
 
+[Exercise 6.4](http://natureofcode.com/book/chapter-6-autonomous-agents/#exercise-64)
+
+[Example 6.3: “Stay within walls” steering behavior](http://natureofcode.com/book/chapter-6-autonomous-agents/#chapter06_example3)
+
+[Exercise 6.5](http://natureofcode.com/book/chapter-6-autonomous-agents/#exercise-65)
+
 ### 6.6  Flow Fields
 [Book](http://natureofcode.com/book/chapter-6-autonomous-agents/#66-flow-fields)
+
+[Exercise 6.6](http://natureofcode.com/book/chapter-6-autonomous-agents/#exercise-66)
+
+[Example 6.4: Flow field following](http://natureofcode.com/book/chapter-6-autonomous-agents/#chapter06_example4)
+
+[Exercise 6.7](http://natureofcode.com/book/chapter-6-autonomous-agents/#exercise-67)
+
+[Exercise 6.8](http://natureofcode.com/book/chapter-6-autonomous-agents/#exercise-68)
 
 ### 6.7  The Dot Product
 [Book](http://natureofcode.com/book/chapter-6-autonomous-agents/#67-the-dot-product)
 
+[Exercise 6.9](http://natureofcode.com/book/chapter-6-autonomous-agents/#exercise-69)
+
 ### 6.8  Path Following
 [Book](http://natureofcode.com/book/chapter-6-autonomous-agents/#68-path-following)
 
+[Example 6.5: Simple path following](http://natureofcode.com/book/chapter-6-autonomous-agents/#chapter06_example5)
+
 ### 6.9 Path Following with Multiple Segments
 [Book](http://natureofcode.com/book/chapter-6-autonomous-agents/#69-path-following-with-multiple-segments)
+
+[Example 6.6: Path following](http://natureofcode.com/book/chapter-6-autonomous-agents/#chapter06_example6)
+
+[Exercise 6.10](http://natureofcode.com/book/chapter-6-autonomous-agents/#exercise-610)
+
+[Exercise 6.11](http://natureofcode.com/book/chapter-6-autonomous-agents/#exercise-611)
 
 ### 6.10  Complex Systems
 [Book](http://natureofcode.com/book/chapter-6-autonomous-agents/#610-complex-systems)
@@ -487,17 +577,47 @@ O código do livro está em Processing 1, que nem sempre funciona em Processing 
 ### 6.11  Group Behaviors (or: Let’s not run into each other)
 [Book](http://natureofcode.com/book/chapter-6-autonomous-agents/#611-group-behaviors-or-lets-not-run-into-each-other)
 
+[Example 6.7: Group behavior: Separation](http://natureofcode.com/book/chapter-6-autonomous-agents/#chapter06_example7)
+
+[Exercise 6.12](http://natureofcode.com/book/chapter-6-autonomous-agents/#exercise-612)
+
+[Exercise 6.13](http://natureofcode.com/book/chapter-6-autonomous-agents/#exercise-613)
+
 ### 6.12  Combinations
 [Book](http://natureofcode.com/book/chapter-6-autonomous-agents/#612-combinations)
 
+[Example 6.8: Combining steering behaviors: Seek and separate](http://natureofcode.com/book/chapter-6-autonomous-agents/#chapter06_example8)
+
+[Exercise 6.14](http://natureofcode.com/book/chapter-6-autonomous-agents/#exercise-614)
+
 ### 6.13  Flocking
 [Book](http://natureofcode.com/book/chapter-6-autonomous-agents/#613-flocking)
+
+[Exercise 6.15](http://natureofcode.com/book/chapter-6-autonomous-agents/#exercise-615)
+
+[Example 6.9: Flocking](http://natureofcode.com/book/chapter-6-autonomous-agents/#chapter06_example9)
+
+[Exercise 6.16](http://natureofcode.com/book/chapter-6-autonomous-agents/#exercise-616)
+
+[Exercise 6.17](http://natureofcode.com/book/chapter-6-autonomous-agents/#exercise-617)
+
+[Exercise 6.18](http://natureofcode.com/book/chapter-6-autonomous-agents/#exercise-618)
+
+[Exercise 6.19](http://natureofcode.com/book/chapter-6-autonomous-agents/#exercise-619)
       
 ### 6.14  Algorithmic Efficiency (or: Why does my $@(*%! run so slowly?)
 [Book](http://natureofcode.com/book/chapter-6-autonomous-agents/#614-algorithmic-efficiency-or-why-does-my-run-so-slowly)
 
+[Example 6.10: Bin-lattice spatial subdivision](http://natureofcode.com/book/chapter-6-autonomous-agents/#chapter06_example10)
+
 ### 6.15  A Few Last Notes: Optimization Tricks
 [Book](http://natureofcode.com/book/chapter-6-autonomous-agents/#615-a-few-last-notes-optimization-tricks)
+
+[Exercise 6.20](http://natureofcode.com/book/chapter-6-autonomous-agents/#exercise-620)
+
+[Exercise 6.21](http://natureofcode.com/book/chapter-6-autonomous-agents/#exercise-621)
+
+[The Ecosystem Project - Step 6 Exercise](http://natureofcode.com/book/chapter-6-autonomous-agents/#the-ecosystem-project)
 
 ## Chapter 7.  Cellular Automata
 [Book](http://natureofcode.com/book/chapter-7-cellular-automata/)
@@ -514,8 +634,20 @@ O código do livro está em Processing 1, que nem sempre funciona em Processing 
 ### 7.4 Drawing an Elementary CA
 [Book](http://natureofcode.com/book/chapter-7-cellular-automata/#74-drawing-an-elementary-ca)
 
+[Example 7.1: Wolfram elementary cellular automata](http://natureofcode.com/book/chapter-7-cellular-automata/#chapter07_example1)
+
+[Exercise 7.1](http://natureofcode.com/book/chapter-7-cellular-automata/#exercise-71)
+
+[Exercise 7.2](http://natureofcode.com/book/chapter-7-cellular-automata/#exercise-72)
+
+[Exercise 7.3](http://natureofcode.com/book/chapter-7-cellular-automata/#exercise-73)
+
+[Exercise 7.4](http://natureofcode.com/book/chapter-7-cellular-automata/#exercise-74)
+
 ### 7.5 Wolfram Classification
 [Book](http://natureofcode.com/book/chapter-7-cellular-automata/#75-wolfram-classification)
+
+[Exercise 7.5](http://natureofcode.com/book/chapter-7-cellular-automata/#exercise-75)
 
 ### 7.6 The Game of Life
 [Book](http://natureofcode.com/book/chapter-7-cellular-automata/#76-the-game-of-life)
@@ -523,11 +655,37 @@ O código do livro está em Processing 1, que nem sempre funciona em Processing 
 ### 7.7  Programming the Game of Life
 [Book](http://natureofcode.com/book/chapter-7-cellular-automata/#77-programming-the-game-of-life)
 
+[Example 7.2: Game of Life](http://natureofcode.com/book/chapter-7-cellular-automata/#chapter07_example2)
+
+[Exercise 7.6](http://natureofcode.com/book/chapter-7-cellular-automata/#exercise-76)
+
+[Exercise 7.7](http://natureofcode.com/book/chapter-7-cellular-automata/#exercise-77)
+
+[Exercise 7.8](http://natureofcode.com/book/chapter-7-cellular-automata/#exercise-78)
+
 ### 7.8 Object-Oriented Cells
 [Book](http://natureofcode.com/book/chapter-7-cellular-automata/#78-object-oriented-cells)
 
+[Example 7.3: Game of Life OOP](http://natureofcode.com/book/chapter-7-cellular-automata/#chapter07_example3)
+
 ### 7.9 Variations of Traditional CA
 [Book](http://natureofcode.com/book/chapter-7-cellular-automata/#79-variations-of-traditional-ca)
+
+[Exercise 7.9](http://natureofcode.com/book/chapter-7-cellular-automata/#exercise-79)
+
+[Exercise 7.10](http://natureofcode.com/book/chapter-7-cellular-automata/#exercise-710)
+
+[Exercise 7.11](http://natureofcode.com/book/chapter-7-cellular-automata/#exercise-711)
+
+[Exercise 7.12](http://natureofcode.com/book/chapter-7-cellular-automata/#exercise-712)
+
+[Exercise 7.13](http://natureofcode.com/book/chapter-7-cellular-automata/#exercise-713)
+
+[Exercise 7.14](http://natureofcode.com/book/chapter-7-cellular-automata/#exercise-714)
+
+[Exercise 7.15](http://natureofcode.com/book/chapter-7-cellular-automata/#exercise-715)
+
+[The Ecosystem Project - Step 7 Exercise](http://natureofcode.com/book/chapter-7-cellular-automata/#the-ecosystem-project)
 
 ## Chapter 8.  Fractals
 [Book](http://natureofcode.com/book/chapter-8-fractals/)
@@ -538,17 +696,67 @@ O código do livro está em Processing 1, que nem sempre funciona em Processing 
 ### 8.2 Recursion
 [Book](http://natureofcode.com/book/chapter-8-fractals/#82-recursion)
 
+[Example 8.1: Recursive Circles I](http://natureofcode.com/book/chapter-8-fractals/#chapter08_example1)
+
+[Example 8.2: Recursion twice](http://natureofcode.com/book/chapter-8-fractals/#chapter08_example2)
+
+[Example 8.3: Recursion four times](http://natureofcode.com/book/chapter-8-fractals/#chapter08_example3)
+
 ### 8.3  The Cantor Set with a Recursive Function
 [Book](http://natureofcode.com/book/chapter-8-fractals/#83-the-cantor-set-with-a-recursive-function)
+
+[Example 8.4: Cantor set](http://natureofcode.com/book/chapter-8-fractals/#chapter08_example4)
+
+[Exercise 8.1](http://natureofcode.com/book/chapter-8-fractals/#exercise-81)
 
 ### 8.4  The Koch Curve and the ArrayList Technique
 [Book](http://natureofcode.com/book/chapter-8-fractals/#84-the-koch-curve-and-the-arraylist-technique)
 
+[Example 8.5: Cantor set](http://natureofcode.com/book/chapter-8-fractals/#chapter08_example5)
+
+[Exercise 8.2](http://natureofcode.com/book/chapter-8-fractals/#exercise-82)
+
+[Exercise 8.3](http://natureofcode.com/book/chapter-8-fractals/#exercise-83)
+
+[Exercise 8.4](http://natureofcode.com/book/chapter-8-fractals/#exercise-84)
+
+[Exercise 8.5](http://natureofcode.com/book/chapter-8-fractals/#exercise-85)
+
 ### 8.5  Trees
 [Book](http://natureofcode.com/book/chapter-8-fractals/#85-trees)
 
+[Example 8.6: Recursive tree](http://natureofcode.com/book/chapter-8-fractals/#chapter08_example6)
+
+[Exercise 8.6](http://natureofcode.com/book/chapter-8-fractals/#exercise-86)
+
+[Example 8.7: Recursive tree](http://natureofcode.com/book/chapter-8-fractals/#chapter08_example7)
+
+[Exercise 8.7](http://natureofcode.com/book/chapter-8-fractals/#exercise-87)
+
+[Exercise 8.8](http://natureofcode.com/book/chapter-8-fractals/#exercise-88)
+
+[Exercise 8.9](http://natureofcode.com/book/chapter-8-fractals/#exercise-89)
+
+[Example 8.8: Stochastic tree](http://natureofcode.com/book/chapter-8-fractals/#chapter08_example8)
+
+[Exercise 8.10](http://natureofcode.com/book/chapter-8-fractals/#exercise-810)
+
+[Exercise 8.11](http://natureofcode.com/book/chapter-8-fractals/#exercise-811)
+
 ### 8.6  L-systems
 [Book](http://natureofcode.com/book/chapter-8-fractals/#86-l-systems)
+
+[Example 8.9: Simple L-system sentence generation](http://natureofcode.com/book/chapter-8-fractals/#chapter08_example9)
+
+[Example 8.10: LSystem](http://natureofcode.com/book/chapter-8-fractals/#chapter08_example10)
+
+[Exercise 8.12](http://natureofcode.com/book/chapter-8-fractals/#exercise-812)
+
+[Exercise 8.13](http://natureofcode.com/book/chapter-8-fractals/#exercise-813)
+
+[Exercise 8.14](http://natureofcode.com/book/chapter-8-fractals/#exercise-814)
+
+[The Ecosystem Project - Step 8 Exercise](http://natureofcode.com/book/chapter-8-fractals/#the-ecosystem-project)
 
 ## Chapter 9.  The Evolution of Code
 [Book](http://natureofcode.com/book/chapter-9-the-evolution-of-code/)
@@ -558,6 +766,8 @@ O código do livro está em Processing 1, que nem sempre funciona em Processing 
 
 ### 9.2 Why Use Genetic Algorithms?
 [Book](http://natureofcode.com/book/chapter-9-the-evolution-of-code/#92-why-use-genetic-algorithms)
+
+[Exercise 9.1](http://natureofcode.com/book/chapter-9-the-evolution-of-code/#exercise-91)
 
 ### 9.3  Darwinian Natural Selection
 [Book](http://natureofcode.com/book/chapter-9-the-evolution-of-code/#93-darwinian-natural-selection)
@@ -574,8 +784,22 @@ O código do livro está em Processing 1, que nem sempre funciona em Processing 
 ### 9.7  Code for Creating the Population
 [Book](http://natureofcode.com/book/chapter-9-the-evolution-of-code/#97-code-for-creating-the-population)
 
+[Exercise 9.2](http://natureofcode.com/book/chapter-9-the-evolution-of-code/#exercise-92)
+
+[Exercise 9.3](http://natureofcode.com/book/chapter-9-the-evolution-of-code/#exercise-93)
+
+[Exercise 9.4](http://natureofcode.com/book/chapter-9-the-evolution-of-code/#exercise-94)
+
+[Exercise 9.5](http://natureofcode.com/book/chapter-9-the-evolution-of-code/#exercise-95)
+
 ### 9.8  Genetic Algorithms: Putting It All Together
 [Book](http://natureofcode.com/book/chapter-9-the-evolution-of-code/#98-genetic-algorithms-putting-it-all-together)
+
+[Example 9.1: Genetic algorithm: Evolving Shakespeare](http://natureofcode.com/book/chapter-9-the-evolution-of-code/#chapter09_example1)
+
+[Exercise 9.6](http://natureofcode.com/book/chapter-9-the-evolution-of-code/#exercise-96)
+
+[Exercise 9.7](http://natureofcode.com/book/chapter-9-the-evolution-of-code/#exercise-97)
 
 ### 9.9  Genetic Algorithms: Make Them Your Own
 [Book](http://natureofcode.com/book/chapter-9-the-evolution-of-code/#99-genetic-algorithms-make-them-your-own)
@@ -586,11 +810,33 @@ O código do livro está em Processing 1, que nem sempre funciona em Processing 
 ### 9.11 Smart Rockets: Putting It All Together
 [Book](http://natureofcode.com/book/chapter-9-the-evolution-of-code/#911-smart-rockets-putting-it-all-together)
 
+[Example 9.2: Simple Smart Rockets](http://natureofcode.com/book/chapter-9-the-evolution-of-code/#chapter09_example2)
+
+[Example 9.3: Smart Rockets](http://natureofcode.com/book/chapter-9-the-evolution-of-code/#chapter09_example3)
+
+[Exercise 9.8](http://natureofcode.com/book/chapter-9-the-evolution-of-code/#exercise-98)
+
+[Exercise 9.9](http://natureofcode.com/book/chapter-9-the-evolution-of-code/#exercise-99)
+
+[Exercise 9.10](http://natureofcode.com/book/chapter-9-the-evolution-of-code/#exercise-910)
+
+[Exercise 9.11](http://natureofcode.com/book/chapter-9-the-evolution-of-code/#exercise-911)
+
+[Exercise 9.12](http://natureofcode.com/book/chapter-9-the-evolution-of-code/#exercise-912)
+
 ### 9.12 Interactive Selection
 [Book](http://natureofcode.com/book/chapter-9-the-evolution-of-code/#912-interactive-selection)
 
+[Example 9.4: Interactive selection](http://natureofcode.com/book/chapter-9-the-evolution-of-code/#chapter09_example4)
+
+[Exercise 9.14](http://natureofcode.com/book/chapter-9-the-evolution-of-code/#exercise-914)
+
 ### 9.13  Ecosystem Simulation
 [Book](http://natureofcode.com/book/chapter-9-the-evolution-of-code/#913-ecosystem-simulation)
+
+[Example 9.5: Evolution ecosystem](http://natureofcode.com/book/chapter-9-the-evolution-of-code/#chapter09_example5)
+
+[The Ecosystem Project - Step 9 Exercise](http://natureofcode.com/book/chapter-9-the-evolution-of-code/#the-ecosystem-project)
 
 ## Chapter 10.  Neural Networks
 [Book](http://natureofcode.com/book/chapter-10-neural-networks/)
@@ -607,8 +853,20 @@ O código do livro está em Processing 1, que nem sempre funciona em Processing 
 ### 10.4  Coding the Perceptron
 [Book](http://natureofcode.com/book/chapter-10-neural-networks/#104-coding-the-perceptron)
 
+[Example 10.1: The Perceptron](http://natureofcode.com/book/chapter-10-neural-networks/#chapter10_example1)
+
+[Exercise 10.1](http://natureofcode.com/book/chapter-10-neural-networks/#exercise-101)
+
+[Exercise 10.2](http://natureofcode.com/book/chapter-10-neural-networks/#exercise-102)
+
 ### 10.5  A Steering Perceptron
 [Book](http://natureofcode.com/book/chapter-10-neural-networks/#105-a-steering-perceptron)
+
+[Example 10.2: Perceptron steering](http://natureofcode.com/book/chapter-10-neural-networks/#chapter10_example2)
+
+[Exercise 10.3](http://natureofcode.com/book/chapter-10-neural-networks/#exercise-103)
+
+[Exercise 10.4](http://natureofcode.com/book/chapter-10-neural-networks/#exercise-104)
 
 ### 10.6  It’s a “Network,” Remember?
 [Book](http://natureofcode.com/book/chapter-10-neural-networks/#106-its-a-network-remember)
@@ -616,8 +874,20 @@ O código do livro está em Processing 1, que nem sempre funciona em Processing 
 ### 10.7  Neural Network Diagrams
 [Book](http://natureofcode.com/book/chapter-10-neural-networks/#107-neural-network-diagrams)
 
+[Example 10.3: Neural network diagram](http://natureofcode.com/book/chapter-10-neural-networks/#chapter10_example3)
+
 ### 10.8  Animating Feed Forward
 [Book](http://natureofcode.com/book/chapter-10-neural-networks/#108-animating-feed-forward)
+
+[Example 10.4: Animating a neural network diagram](http://natureofcode.com/book/chapter-10-neural-networks/#chapter10_example4)
+
+[Exercise 10.5](http://natureofcode.com/book/chapter-10-neural-networks/#exercise-105)
+
+[Exercise 10.6](http://natureofcode.com/book/chapter-10-neural-networks/#exercise-106)
+
+[Exercise 10.7](http://natureofcode.com/book/chapter-10-neural-networks/#exercise-107)
+
+[The Ecosystem Project - Step 10 Exercise](http://natureofcode.com/book/chapter-10-neural-networks/#the-ecosystem-project)
 
 ## Further Reading
 [Book](http://natureofcode.com/book/further-reading)
