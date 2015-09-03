@@ -17,6 +17,8 @@ Para poder verificar o site antes de commitar as mudanças, é preciso instalar 
     - `source 'https://rubygems.org'`
     - `gem 'github-pages'`
 1. Salve e feche o arquivo. 
+1. Verifique a versão do git: `git --version`
+    - Se der erro, vai pedir pra atualizar as Command Line Tools ou algo do tipo do Xcode. Fecha o terminal, abre de novo e rode `git --version` de novo. Se rodar sem erro, dá pra continuar a instalação do Jekyll.
 1. Rode este comando no terminal: `bundle install`
     - Pode ser que no meio do caminho ela peça sua senha. Entre com a senha e continue. 
 1. Senta e espera. Quando terminar de instalar tudo, você já pode usar o Jekyll! 
