@@ -1,3 +1,18 @@
+## Meeting 002: Thu Sept 10, 2015
+
+Regarding the exercises and examples of the [Introduction](https://github.com/whysasse/mcqb/wiki/Indice-do-Livro#introduction) of *Nature of Code*:
+- functions `noise(t)` and `noiseSeed(t)`;
+
+We also talked about: 
+- problems on the website: we're not able to embed images or sketches on posts. 
+- we agreed on the mock-up Ennio has created for the website. 
+
+For next meeting, we should prepare the exercises and examples of the … of *Nature of Code*. 
+
+Date of next meeting: Thu Sept 10, 2015.
+
+---
+
 ## Meeting 001: Wed Sept 02, 2015
 We talked about: 
 - We discussed general artistic direction for the project. It's an on-going discussion. 
@@ -7,6 +22,6 @@ We talked about:
 - We decided on file name conventions. 
 - We must create a standart header identification inside code files (project name, our names, chapter/exercise, etc.)
 
-For next meeting, we should prepare the exercises and examples of the [Introduction](https://github.com/whysasse/mcqb/wiki/Indice-do-Livro#introduction) of *Nature of Code*. 
+For the next meeting, we should prepare the exercises and examples of the [Introduction](https://github.com/whysasse/mcqb/wiki/Indice-do-Livro#introduction) of *Nature of Code*. 
 
-Date of next meeting: Thu Sept 10, 2015.
+**Proposed date of next meeting: Thu Sept 10, 2015.**
