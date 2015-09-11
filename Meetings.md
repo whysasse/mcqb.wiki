@@ -5,11 +5,11 @@ Regarding the exercises and examples of the [Introduction](https://github.com/wh
 
 We also talked about: 
 - problems on the website: we're not able to embed images or sketches on posts. 
-- we agreed on the mock-up Ennio has created for the website. 
+- We agreed on the mock-up Ennio has created for the website. As the sketch is not responsive, we'll decide on a fixed width for it.
 
 For next meeting, we should prepare the exercises and examples of the … of *Nature of Code*. 
 
-Date of next meeting: Thu Sept 10, 2015.
+**Proposed date for the next meeting: Thu Sept 16, 2015.**
 
 ---
 
@@ -24,4 +24,4 @@ We talked about:
 
 For the next meeting, we should prepare the exercises and examples of the [Introduction](https://github.com/whysasse/mcqb/wiki/Indice-do-Livro#introduction) of *Nature of Code*. 
 
-**Proposed date of next meeting: Thu Sept 10, 2015.**
+**Proposed date for the next meeting: Thu Sept 10, 2015.**
