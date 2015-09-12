@@ -108,7 +108,8 @@ Sempre que concluirmos um exercício ou variação de um exercício, vamos adici
 
 ## Cabeçalho para os sketches
 
-`/*
+````
+/*
 
 MCQB is an artistic project by Ennio Franco and Fabio Sasseron
 Check it out: http://whysasse.github.io/mcqb/about/
@@ -116,4 +117,5 @@ Check it out: http://whysasse.github.io/mcqb/about/
 Nature of Code | Chapter 01 | Exercise 1.4 | Variation 1
 "Fireflies in the sky"
 
-*/`
+*/
+````
