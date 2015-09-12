@@ -104,3 +104,16 @@ Sempre que houver algum bug ou problema que afete o trabalho deste projeto, vamo
 ## Atualização do Índice do Livro
 
 Sempre que concluirmos um exercício ou variação de um exercício, vamos adicionar um link da página do site para o [[Índice do livro|Indice do livro]].
+
+
+## Cabeçalho para os sketches
+
+`/*`
+
+`MCQB is an artistic project by Ennio Franco and Fabio Sasseron`
+`Check it out: http://whysasse.github.io/mcqb/about/`
+
+`Nature of Code | Chapter 01 | Exercise 1.4 | Variation 1`
+`"Fireflies in the sky"`
+
+`*/`
