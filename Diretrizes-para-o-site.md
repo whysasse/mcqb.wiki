@@ -39,7 +39,8 @@ Para poder verificar o site antes de commitar as mudanças, é preciso instalar 
 1. Senta e espera. Quando terminar de instalar tudo, você já pode usar o Jekyll! 
 
 ### Para rodar o Jekyll localmente
-- Rode o seguinte comando no terminal dentro do diretório local do site: `bundle exec jekyll serve --baseurl ''`
+- Rode o seguinte comando no terminal dentro do diretório local do site: 
+    - `bundle exec jekyll serve --baseurl ''`
 - Abra o endereço indicado num browser e voilà! 
 
 Para terminar o servidor Jekyll, use `ctrl+c`.
