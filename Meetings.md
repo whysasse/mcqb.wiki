@@ -1,4 +1,35 @@
-## Meeting 002: Thu Sept 10, 2015
+## Meeting 004: Wed 2015.09.30
+
+### Website:
+- Ennio will correct the hamburger menu; it should be transparent. 
+- Ennio updated the website mockup. It's great! :D
+- We'll create 720px-wide sketches. 
+
+### The Ecosystem Project
+- What is the background history of our projet? It's a gay night club full of bears, drag queens, go-go boys, bartenders, camp queens, etc. 
+- The creatures will coexist and may interact with each other. 
+- The creatures will interact with environmental elements like booze, music, heat, drugs, etc.
+
+### Procedures to create the Ecosystem 
+- Each one of us will create a separate creature in the Ecosystem, i.e., two classes. 
+- Ennio will work on the bears and Fabio on the drag queens.
+
+**For next meeting**, we should prepare the first exercise of the Ecosystem and the exercises and examples of the [chapter 2](http://natureofcode.com/book/chapter-2-forces/)of *Nature of Code*. 
+
+**Proposed date for the next meeting: Thu Oct 7, 2015.**
+
+---
+
+## Meeting 003: Wed 2015.09.23
+We talked mostly about the website layout. 
+- we agreed on the mockup proposed by ennio.
+- ennio proposes to use the [lanyon](http://lanyon.getpoole.com) template
+- fabio will install the template and adapt its CSS to use the Cousine font. 
+- after that, ennio will adjust the CSS
+
+---
+
+## Meeting 002: Thu 2015.09.10
 
 Regarding the exercises and examples of the [Introduction](https://github.com/whysasse/mcqb/wiki/Indice-do-Livro#introduction) of *Nature of Code*:
 - functions `noise(t)` and `noiseSeed(t)`;
@@ -7,13 +38,11 @@ We also talked about:
 - problems on the website: we're not able to embed images or sketches on posts. 
 - We agreed on the mock-up Ennio has created for the website. As the sketch is not responsive, we'll decide on a fixed width for it.
 
-For next meeting, we should prepare the exercises and examples of the … of *Nature of Code*. 
-
 **Proposed date for the next meeting: Thu Sept 16, 2015.**
 
 ---
 
-## Meeting 001: Wed Sept 02, 2015
+## Meeting 001: Wed 2015.09.02
 We talked about: 
 - We discussed general artistic direction for the project. It's an on-going discussion. 
 - Ennio is going  to prepare a mock-up so we can talk about a visual language for the website.
