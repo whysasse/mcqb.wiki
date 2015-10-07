@@ -22,7 +22,7 @@
 - Each one of us will create a separate creature in the Ecosystem, i.e., two classes. 
 - Ennio will work on the bears and Fabio on the drag queens.
 
-**For next meeting**, we should prepare the first exercise of the Ecosystem and the exercises and examples of the [chapter 2](http://natureofcode.com/book/chapter-2-forces/)of *Nature of Code*. 
+**For next meeting**, we should prepare the first exercise of the Ecosystem and the exercises and examples of the [chapter 2](http://natureofcode.com/book/chapter-2-forces/) of *Nature of Code*. 
 
 **Proposed date for the next meeting: Thu Oct 7, 2015.**
 
