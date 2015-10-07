@@ -1,3 +1,11 @@
+## Meeting 005: Wed 2015.10.07
+
+### The Ecosystem Project
+- We've completed the exercise 1 of the Ecosystem Project.
+- We still have to clean up the code and make some tweaks.
+
+**For next meeting**, we will continue to [chapter 2](http://natureofcode.com/book/chapter-2-forces/).
+
 ## Meeting 004: Wed 2015.09.30
 
 ### Website:
