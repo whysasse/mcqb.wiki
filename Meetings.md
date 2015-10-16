@@ -1,3 +1,13 @@
+## Meeting 006: Wed 2015.10.16
+
+### Update each other
+- Ennio is working on chapter 2, part 2.9
+- Fabio is working on chapter 2, part 2.5
+- Having a previous knowledge of math and physics really helps! 
+- We're going to finish chapter 2, then we're going to pause for a discussion about the use of Vectors. 
+
+**For next meeting**, we will continue to [chapter 2](http://natureofcode.com/book/chapter-2-forces/).
+
 ## Meeting 005: Wed 2015.10.07
 
 ### The Ecosystem Project
