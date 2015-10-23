@@ -48,6 +48,12 @@ Para terminar o servidor Jekyll, use `ctrl+c`.
 ### Para atualizar o Jekyll
 Rode o seguinte comando no terminal dentro do diretório local do site: `bundle update`
 
+### If you update Mac OS
+- Follow the steps above as if to reinstall `bundle`
+- Run `sudo gem install jekyll`
+
+You should be up and running. 
+
 ## Important notes on configuring Jekyll for GitHub Project Pages
 Because we're using GitHub Project Pages, some information is needed inside `_config.yml`:
 - `url: http://whysasse.github.io/mcqb`
