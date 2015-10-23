@@ -1,3 +1,8 @@
+## Meeting 007: Fri 2015.10.23
+
+- After updating Mac OS, we had to reinstall `jekyll` locally. The procedure is documented on the wiki. 
+- We also discussed friction and drag forces.
+
 ## Meeting 006: Wed 2015.10.16
 
 ### Update each other
