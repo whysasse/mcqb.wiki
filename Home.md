@@ -10,13 +10,18 @@ We've created our [[own book index|Indice do Livro]] so we can, at first, own th
 
 > **At this moment, we're working on the book's [[Introduction|Indice-do-Livro#introduction]].**
 
-### Inspirações e frutos 
-Veja algumas [[referências|Referencias]] de outros projetos que nos inspiram e as [[ideias|Ideias]] que tivemos para o ecosystem criado como projeto paralelo no livro *Nature of Code*.
+### Inspirations
+Have a look at some [[references|Referencias]] we take from other projects that inspired us and ideas we've collected for our ecosystem project, as a side project suggested by the book *Nature of Code*.
 
 ## Meta
 - [[Diretrizes]] gerais do projeto prar documentar as políticas de uso do wiki, da estrutura de arquivos e de uso das *issues*
 - [Esquema de organização](https://www.mindomo.com/mindmap/67eb122c4f1e4956bcdf4c58d28a6539) do código, do Wiki, das páginas do site e demais componentes do projeto
 - [[Diretrizes para o site]] de nosso projeto
+
+## Meta
+- General guidelines: project's general guidelines to document the wiki's use policies, file structure and use of *issues*
+- Organization chart: how we organize the code, the Wiki, the website's pages and other components
+- Website guidelines
 
 ## Arquivo
 Questões resolvidas: 
