@@ -6,6 +6,8 @@ We'll be using the book *[Nature of Code](http://natureofcode.com)* as our start
 
 Criamos um [[índice próprio do livro|Indice do Livro]] para que possamos, a princípio, nos apropriar da organização do conhecimento no livro e também para documentarmos nossas dúvidas e idéias à medida que progredimos por seus exemplos e exercícios.
 
+We've created our [[own book index|Indice do Livro]] so we can, at first, own the book's knowledge structure and also to note down our questions and ideas as we progress through the examples and exercises.
+
 > **Neste momento, estamos trabalhando na [[Introdução|Indice-do-Livro#introduction]] do livro.**
 
 ### Inspirações e frutos 
@@ -18,4 +20,4 @@ Veja algumas [[referências|Referencias]] de outros projetos que nos inspiram e 
 
 ## Arquivo
 Questões resolvidas: 
-- [[Escolhendo um servidor]]
+- [[Escolhendo um servidor]
