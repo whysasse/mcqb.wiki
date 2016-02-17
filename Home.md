@@ -4,14 +4,12 @@
 ### Our path
 We'll be using the book *[Nature of Code](http://natureofcode.com)* as our starting point. The author, Daniel Shiffman, provides the book's [code](https://github.com/shiffman/The-Nature-of-Code-Examples) and [videos](https://vimeo.com/channels/natureofcode) free of charge.
 
-Criamos um [[índice próprio do livro|Indice do Livro]] para que possamos, a princípio, nos apropriar da organização do conhecimento no livro e também para documentarmos nossas dúvidas e idéias à medida que progredimos por seus exemplos e exercícios.
-
-We've created our [[own book index|Indice do Livro]] so we can, at first, own the book's knowledge structure and also to note down our questions and ideas as we progress through the examples and exercises.
+We've created our [[own book index|Book index]] so we can, at first, own the book's knowledge structure and also to note down our questions and ideas as we progress through the examples and exercises.
 
 > **At this moment, we're working on the book's [[Introduction|Book-index#introduction]].**
 
 ### Inspirations
-Have a look at some [[references|Referencias]] we take from other projects that inspired us and ideas we've collected for our ecosystem project, as a side project suggested by the book *Nature of Code*.
+Have a look at some [[references|References]] we take from other projects that inspired us and ideas we've collected for our ecosystem project, as a side project suggested by the book *Nature of Code*.
 
 ## Meta
 - [[General guidelines]]: wiki's use policies, file structure and use of *issues*
