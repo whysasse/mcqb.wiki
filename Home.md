@@ -12,7 +12,7 @@ We've created our [[own book index|Book index]] so we can, at first, own the boo
 Have a look at some [[references|References]] we take from other projects that inspired us and ideas we've collected for our ecosystem project, as a side project suggested by the book *Nature of Code*.
 
 ## Meta
-- [[General guidelines]]: wiki's use policies, file structure and use of *issues*
+- [[Project guidelines]]: wiki's use policies, file structure and use of *issues*
 - [Structure chart](https://www.mindomo.com/mindmap/67eb122c4f1e4956bcdf4c58d28a6539): how we structure the code, the Wiki, the website's pages and other components
 - [[Website guidelines]]: how to setup and add pages to the website
 
