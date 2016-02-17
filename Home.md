@@ -18,4 +18,4 @@ Have a look at some [[references|References]] we take from other projects that i
 
 ## Archive
 Solved issues:
-- [[Choosing a server]
+- [[Choosing a server]]
